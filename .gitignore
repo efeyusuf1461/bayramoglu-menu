@@ -1,0 +1,6 @@
+node_modules/
+cloudflared.exe
+*.log
+.system_generated/
+.agents/
+.gemini/

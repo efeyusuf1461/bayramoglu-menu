@@ -1,0 +1,1135 @@
+{
+  "restaurant": {
+    "name": "Bayramoğlu Gözleme ve Makarna",
+    "slogan": "Doğallığın ve lezzetin buluştuğu adres...",
+    "phone1": "0541 553 77 58",
+    "phone2": "0507 804 88 54",
+    "delivery": true,
+    "currency": "TL",
+    "categories": [
+      "Gözleme Çeşitleri",
+      "Makarna Çeşitleri",
+      "Fettuccine",
+      "Tost Çeşitleri",
+      "Wrap",
+      "Atıştırmalıklar"
+    ],
+    "adminPin": "1234",
+    "table_count": 10,
+    "wifi_ssid": "Bayramoglu_Misafir",
+    "wifi_password": "lezzetinadresi",
+    "working_hours": "Hergün 08:30 - 23:30",
+    "min_order": 100,
+    "google_rating": "4.9 ⭐ (1.200+ Yorum)"
+  },
+  "categories": [
+    {
+      "id": "gozleme",
+      "name": "Gözleme Çeşitleri",
+      "icon": "🥙",
+      "color": "#4a7c59"
+    },
+    {
+      "id": "makarna",
+      "name": "Makarna Çeşitleri",
+      "icon": "🍝",
+      "color": "#8B4513"
+    },
+    {
+      "id": "fettuccine",
+      "name": "Fettuccine",
+      "icon": "🍜",
+      "color": "#c0392b"
+    },
+    {
+      "id": "tost",
+      "name": "Tost Çeşitleri",
+      "icon": "🍞",
+      "color": "#d35400"
+    },
+    {
+      "id": "wrap",
+      "name": "Wrap",
+      "icon": "🌯",
+      "color": "#27ae60"
+    },
+    {
+      "id": "atistirmalik",
+      "name": "Atıştırmalıklar",
+      "icon": "🥟",
+      "color": "#8e44ad"
+    }
+  ],
+  "products": [
+    {
+      "id": "g1",
+      "category": "gozleme",
+      "name": "Peynirli Gözleme",
+      "price": 220,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g2",
+      "category": "gozleme",
+      "name": "Kaşarlı Gözleme",
+      "price": 220,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g3",
+      "category": "gozleme",
+      "name": "Kıymalı Soğanlı Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "g4",
+      "category": "gozleme",
+      "name": "Sucuklu Kaşarlı Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g5",
+      "category": "gozleme",
+      "name": "Patatesli Gözleme",
+      "price": 220,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g6",
+      "category": "gozleme",
+      "name": "Patates Kaşarlı Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g7",
+      "category": "gozleme",
+      "name": "Ispanaklı Peynirli Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g8",
+      "category": "gozleme",
+      "name": "Lör Peynirli Maydanozlu Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g9",
+      "category": "gozleme",
+      "name": "Ege Usulü Otlu Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g10",
+      "category": "gozleme",
+      "name": "Mantar Kaşarlı Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g11",
+      "category": "gozleme",
+      "name": "Pastırmalı Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "g12",
+      "category": "gozleme",
+      "name": "Tahınli Cevizli Gözleme",
+      "price": 250,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g13",
+      "category": "gozleme",
+      "name": "Karışık Gözleme",
+      "price": 580,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "g14",
+      "category": "gozleme",
+      "name": "Patlıcanlı Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g15",
+      "category": "gozleme",
+      "name": "Üç Peynirli Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g16",
+      "category": "gozleme",
+      "name": "Tatlı Kız Biberli Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "g17",
+      "category": "gozleme",
+      "name": "Acı Kız Biberli Gözleme",
+      "price": 280,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "acili"
+      ]
+    },
+    {
+      "id": "g18",
+      "category": "gozleme",
+      "name": "Kız Biberli Kaşarlı Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g19",
+      "category": "gozleme",
+      "name": "Patates Tavuklu Gözleme",
+      "price": 350,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g20",
+      "category": "gozleme",
+      "name": "Patates Zeytinli Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g21",
+      "category": "gozleme",
+      "name": "Zeytin Kaşarlı Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "g22",
+      "category": "gozleme",
+      "name": "Patates Lorlu Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "g23",
+      "category": "gozleme",
+      "name": "Patlıcan Tavuk Mantar Gözleme",
+      "price": 350,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g24",
+      "category": "gozleme",
+      "name": "Prasa Lorlu Gözleme",
+      "price": 300,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g25",
+      "category": "gozleme",
+      "name": "Tavuk Kaşarlı Gözleme",
+      "price": 350,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "g26",
+      "category": "gozleme",
+      "name": "Special Domatesli Biberli Gözleme",
+      "price": 400,
+      "description": "Geleneksel el açması incecik yufka, taze tereyağı ile sacda nar gibi pişirilir.",
+      "image": "https://images.unsplash.com/photo-1599488615731-7e5c2823ff28?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "m1",
+      "category": "makarna",
+      "name": "Special Makarna",
+      "price": 560,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m2",
+      "category": "makarna",
+      "name": "Ketçaplı Tavuklu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m3",
+      "category": "makarna",
+      "name": "Kıymalı Tavuklu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer"
+      ]
+    },
+    {
+      "id": "m4",
+      "category": "makarna",
+      "name": "Pesto Soslu Tavuklu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m5",
+      "category": "makarna",
+      "name": "Domates Soslu Tavuklu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "m6",
+      "category": "makarna",
+      "name": "Mantarlı Kremalı Tavuklu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m7",
+      "category": "makarna",
+      "name": "Acılı Tavuklu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "acili"
+      ]
+    },
+    {
+      "id": "m8",
+      "category": "makarna",
+      "name": "Barbekülü Soslu Tavuklu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m9",
+      "category": "makarna",
+      "name": "Kör Soslu Tavuklu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m10",
+      "category": "makarna",
+      "name": "Kremalı Tavuklu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer"
+      ]
+    },
+    {
+      "id": "m11",
+      "category": "makarna",
+      "name": "Kürli Sebzeli Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "m12",
+      "category": "makarna",
+      "name": "Dört Peynirli Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "m13",
+      "category": "makarna",
+      "name": "Mac & Cheese Tavuklu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m14",
+      "category": "makarna",
+      "name": "Cheddar Soslu Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m15",
+      "category": "makarna",
+      "name": "Soya Soslu Sebzeli Makarna",
+      "price": 280,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "m16",
+      "category": "makarna",
+      "name": "Soya Soslu Pastırmalı Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m17",
+      "category": "makarna",
+      "name": "Soya Soslu Sebzeli Makarna",
+      "price": 380,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "m18",
+      "category": "makarna",
+      "name": "Avokadolu Kremalı Makarna",
+      "price": 380,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m19",
+      "category": "makarna",
+      "name": "Bolonez Soslu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m20",
+      "category": "makarna",
+      "name": "Sıomontlu Special Makarna",
+      "price": 380,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "m21",
+      "category": "makarna",
+      "name": "Ton Balıklı Makarna",
+      "price": 550,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m22",
+      "category": "makarna",
+      "name": "Napolitan Soslu Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m23",
+      "category": "makarna",
+      "name": "Kör Biberli Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "m24",
+      "category": "makarna",
+      "name": "Patlıcanlı Kremalı Makarna",
+      "price": 300,
+      "description": "Özel tarifli soslar, taze baharatlar ve birinci kalite İtalyan usulü makarna.",
+      "image": "https://images.unsplash.com/photo-1621996346565-e3d5d62817d2?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "f1",
+      "category": "fettuccine",
+      "name": "Dört Peynirli Fettuccine",
+      "price": 350,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer",
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "f2",
+      "category": "fettuccine",
+      "name": "Mac & Cheese Fettuccine",
+      "price": 380,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f3",
+      "category": "fettuccine",
+      "name": "Kör Soslu Fettuccine",
+      "price": 380,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f4",
+      "category": "fettuccine",
+      "name": "Körili Sebzeli Fettuccine",
+      "price": 350,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "f5",
+      "category": "fettuccine",
+      "name": "Karidesli Fettuccine",
+      "price": 580,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f6",
+      "category": "fettuccine",
+      "name": "Acı Tavuklu Fettuccine",
+      "price": 350,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer",
+        "acili"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "fettuccine",
+      "name": "Alfredo Fettuccine",
+      "price": 350,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "fettuccine",
+      "name": "Pesto Soslu Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f9",
+      "category": "fettuccine",
+      "name": "Rose Soslu Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f10",
+      "category": "fettuccine",
+      "name": "Patlıcanlı Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f11",
+      "category": "fettuccine",
+      "name": "Barbek ülü Soslu Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "fettuccine",
+      "name": "Soya Soslu Sebzeli Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "f13",
+      "category": "fettuccine",
+      "name": "Domatesiz Soslu Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f14",
+      "category": "fettuccine",
+      "name": "Tavuklu Mantarlı Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "f15",
+      "category": "fettuccine",
+      "name": "Anabibata Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "f16",
+      "category": "fettuccine",
+      "name": "Kör Biberli Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "f17",
+      "category": "fettuccine",
+      "name": "Bal Kabağı Fettuccine",
+      "price": 400,
+      "description": "Yoğun kıvamlı taze krema, mantar ve parmesan lezzetiyle harmanlanmış şef spesiyali.",
+      "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t1",
+      "category": "tost",
+      "name": "Kaşarlı Tost",
+      "price": 150,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t2",
+      "category": "tost",
+      "name": "Sucuklu Tost",
+      "price": 150,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t3",
+      "category": "tost",
+      "name": "Sucuklu Kaşarlı Tost",
+      "price": 200,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t4",
+      "category": "tost",
+      "name": "İzmir Kumru",
+      "price": 200,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer"
+      ]
+    },
+    {
+      "id": "t5",
+      "category": "tost",
+      "name": "Bol Dolu Tost",
+      "price": 250,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t6",
+      "category": "tost",
+      "name": "Izgara Tavuk Tost",
+      "price": 260,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t7",
+      "category": "tost",
+      "name": "Salçalı Tost",
+      "price": 200,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t8",
+      "category": "tost",
+      "name": "Bol Sucuk & Kaşarlı Tost",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t9",
+      "category": "tost",
+      "name": "Susarlık Tostu",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "t10",
+      "category": "tost",
+      "name": "Avyokitli Tostu",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t11",
+      "category": "tost",
+      "name": "Mantarlı Kaşarlı Tost",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "t12",
+      "category": "tost",
+      "name": "Yumurtalı Sucuklu Tost",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t13",
+      "category": "tost",
+      "name": "Salamlı Sucuklu Kaşarlı Tost",
+      "price": 350,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    },
+    {
+      "id": "t14",
+      "category": "tost",
+      "name": "Izgara Helvalı Sucuklu Tost",
+      "price": 300,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "t15",
+      "category": "tost",
+      "name": "Karışık Tost",
+      "price": 350,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "t16",
+      "category": "tost",
+      "name": "Special Şefin Tost",
+      "price": 350,
+      "description": "Bol malzemeli, çıtır ekmek ve taze eritilmiş özel kaşar peyniri eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "w1",
+      "category": "wrap",
+      "name": "Sebze Wrap",
+      "price": 150,
+      "description": "Özel soslu taze lavaş, yeşillik ve patates kızartması ile servis edilir.",
+      "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "w2",
+      "category": "wrap",
+      "name": "Et Wrap",
+      "price": 600,
+      "description": "Özel soslu taze lavaş, yeşillik ve patates kızartması ile servis edilir.",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "w3",
+      "category": "wrap",
+      "name": "Tavuk Wrap",
+      "price": 485,
+      "description": "Özel soslu taze lavaş, yeşillik ve patates kızartması ile servis edilir.",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "a1",
+      "category": "atistirmalik",
+      "name": "Çiğ Börek (4 adet, sıymalı, peynirli veya patatesli)",
+      "price": 400,
+      "description": "4 adet, sıymalı, peynirli veya patatesli",
+      "image": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "a2",
+      "category": "atistirmalik",
+      "name": "Mantı",
+      "price": 400,
+      "description": "Sıcak ve çıtır lezzetler, özel dip soslar eşliğinde.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masa QR Kodları ve Baskı Standları — Bayramoğlu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+  <style>
+    :root {
+      --primary-dark: #0a1f12;
+      --primary:      #14331d;
+      --accent-gold:  #d4af37;
+      --accent-gold-glow: rgba(212,175,55,0.25);
+      --bg:           #f4f7f4;
+      --card-bg:      #ffffff;
+      --border:       #e2e8e3;
+      --text:         #141c16;
+      --text-muted:   #617066;
+      --font-serif:   'Playfair Display', Georgia, serif;
+      --font-sans:    'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    /* ── HEADER (Hidden on print) ── */
+    .page-header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--accent-gold);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .header-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--accent-gold);
+      object-fit: cover;
+    }
+    .header-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .header-sub {
+      font-size: 11.5px;
+      color: var(--accent-gold);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all .2s;
+      font-family: inherit;
+    }
+    .btn-gold {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      font-weight: 800;
+    }
+    .btn-gold:hover {
+      background: #b8972e;
+      color: #fff;
+      box-shadow: 0 4px 12px var(--accent-gold-glow);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #fff;
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    /* ── CONTROLS CARD (Hidden on print) ── */
+    .controls-wrap {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+    .controls-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 18px 24px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .controls-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .input-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .input-control {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .input-control:focus {
+      border-color: var(--accent-gold);
+    }
+
+    /* ── CARDS GRID ── */
+    .cards-container {
+      max-width: 1200px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 24px;
+    }
+
+    /* ── LUXURY TABLE STAND CARD (A6 VIBE) ── */
+    .stand-card {
+      background: #ffffff;
+      border: 2px solid var(--primary);
+      border-radius: 20px;
+      padding: 24px 20px 20px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 6px 20px rgba(10,31,18,0.06);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: all .2s;
+      page-break-inside: avoid;
+    }
+    .stand-card:hover {
+      box-shadow: 0 12px 30px rgba(10,31,18,0.12);
+      border-color: var(--accent-gold);
+    }
+
+    .stand-card-border-decor {
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(212,175,55,0.4);
+      border-radius: 14px;
+      pointer-events: none;
+    }
+
+    .stand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 2px solid var(--accent-gold);
+      object-fit: cover;
+      margin-bottom: 8px;
+      background: var(--primary-dark);
+    }
+    .stand-brand-name {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      letter-spacing: -0.2px;
+    }
+    .stand-table-title {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--primary);
+      margin: 4px 0 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--accent-gold);
+      padding-bottom: 4px;
+      display: inline-block;
+    }
+
+    .stand-qr-box {
+      background: #ffffff;
+      padding: 10px;
+      border-radius: 14px;
+      border: 1px solid #e0e6e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .stand-qr-box img, .stand-qr-box canvas {
+      display: block;
+      width: 160px;
+      height: 160px;
+    }
+
+    .stand-instruction {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+      line-height: 1.4;
+      margin-bottom: 12px;
+      max-width: 220px;
+    }
+    .stand-wifi-badge {
+      background: #eef5ee;
+      border: 1px solid #d5e5d6;
+      border-radius: 20px;
+      padding: 4px 10px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .card-actions-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      margin-top: auto;
+    }
+    .card-btn {
+      flex: 1;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      color: var(--text);
+      transition: all .15s;
+    }
+    .card-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    /* ── PRINT MEDIA STYLES ── */
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .page-header, .controls-wrap, .card-actions-row {
+        display: none !important;
+      }
+      .cards-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        max-width: 100%;
+        margin: 0;
+        padding: 10px;
+      }
+      .stand-card {
+        border: 2px solid #000;
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 20px;
+      }
+      .stand-card-border-decor {
+        border-color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header class="page-header">
+    <div class="header-left">
+      <img src="images/logo.png" alt="Bayramoğlu" class="header-logo" onerror="this.src='images/logo_candidate.png'">
+      <div>
+        <h1 class="header-title">Masa QR Kodları ve Masa Standı Baskısı</h1>
+        <div class="header-sub">Bayramoğlu Gözleme & Makarna</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a href="admin.html" class="btn btn-secondary">← Admin Paneli</a>
+      <button class="btn btn-gold" onclick="window.print()">
+        <span>🖨️</span> <span>Masa Kartlarını Yazdır (A4)</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ── CONTROLS BAR ── -->
+  <div class="controls-wrap">
+    <div class="controls-card">
+      <div class="controls-group">
+        <label class="input-label">Masa Sayısı:</label>
+        <input type="number" id="inputTableCount" class="input-control" value="10" min="1" max="100" style="width:70px" onchange="generateAll()">
+
+        <label class="input-label" style="margin-left:14px">Menü URL:</label>
+        <input type="text" id="inputBaseUrl" class="input-control" style="min-width:280px" onchange="generateAll()">
+      </div>
+      <div class="controls-group">
+        <button class="btn btn-gold" onclick="window.print()">
+          <span>🖨️</span> <span>A4 Yazdır</span>
+        </button>
+        <button class="btn" style="background:#fff;border:1px solid var(--border);color:var(--text)" onclick="copyGeneralLink()">
+          <span>🔗</span> <span>Genel Linki Kopyala</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TABLE STAND CARDS CONTAINER ── -->
+  <main class="cards-container" id="cardsGrid">
+    <!-- Stand cards dynamically rendered here -->
+  </main>
+
+  <!-- ── JAVASCRIPT ENGINE ── -->
+  <script>
+    let RESTAURANT = {};
+
+    window.addEventListener('DOMContentLoaded', async () => {
+      // 1. Resolve baseUrl (defaults to current origin)
+      document.getElementById('inputBaseUrl').value = window.location.origin;
+
+      // 2. Fetch restaurant data to get dynamic table_count
+      try {
+        const res = await fetch('/data/menu.json?t=' + Date.now());
+        if (res.ok) {
+          const d = await res.json();
+          RESTAURANT = d.restaurant || {};
+          if (RESTAURANT.table_count) {
+            document.getElementById('inputTableCount').value = RESTAURANT.table_count;
+          }
+        }
+      } catch(e) {}
+
+      generateAll();
+    });
+
+    function getBaseUrl() {
+      return document.getElementById('inputBaseUrl').value.trim().replace(/\/$/, '') || window.location.origin;
+    }
+
+    function generateAll() {
+      const count = parseInt(document.getElementById('inputTableCount').value) || 10;
+      const base = getBaseUrl();
+      const grid = document.getElementById('cardsGrid');
+      grid.innerHTML = '';
+
+      const wifiName = RESTAURANT.wifi_ssid || 'Bayramoglu_Misafir';
+      const wifiPass = RESTAURANT.wifi_password || 'lezzetinadresi';
+
+      for (let i = 1; i <= count; i++) {
+        const tableUrl = `${base}/?masa=${i}`;
+        const card = document.createElement('div');
+        card.className = 'stand-card';
+        card.id = `standCard-${i}`;
+
+        card.innerHTML = `
+          <div class="stand-card-border-decor"></div>
+          <img src="images/logo.png" alt="Logo" class="stand-logo" onerror="this.src='images/logo_candidate.png'">
+          <div class="stand-brand-name">Bayramoğlu Gözleme & Makarna</div>
+          <div class="stand-table-title">MASA ${i}</div>
+
+          <div class="stand-qr-box" id="qrWrap-${i}"></div>
+
+          <p class="stand-instruction">Telefonunuzun kamerası ile okutarak menümüzü inceleyebilir ve sipariş verebilirsiniz.</p>
+          <div class="stand-wifi-badge">
+            <span>📶 Wi-Fi:</span> <span>${wifiName}</span> • <span>Şifre:</span> <span>${wifiPass}</span>
+          </div>
+
+          <div class="card-actions-row">
+            <button class="card-btn" onclick="downloadSingleQR(${i})">📥 PNG İndir</button>
+            <button class="card-btn" onclick="copyTableUrl('${tableUrl}')">🔗 Linki Kopyala</button>
+          </div>
+        `;
+
+        grid.appendChild(card);
+
+        // Generate QR code
+        new QRCode(document.getElementById(`qrWrap-${i}`), {
+          text: tableUrl,
+          width: 160,
+          height: 160,
+          colorDark: '#0a1f12',
+          colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
+    }
+
+    function copyTableUrl(url) {
+      navigator.clipboard.writeText(url)
+        .then(() => alert('Masa URL linki kopyalandı:\n' + url))
+        .catch(() => prompt('Masa URL:', url));
+    }
+
+    function copyGeneralLink() {
+      const url = getBaseUrl();
+      navigator.clipboard.writeText(url)
+        .then(() => alert('Genel Menü URL linki kopyalandı:\n' + url))
+        .catch(() => prompt('Menü URL:', url));
+    }
+
+    function downloadSingleQR(tableNum) {
+      const wrap = document.getElementById(`qrWrap-${tableNum}`);
+      if (!wrap) return;
+      const canvas = wrap.querySelector('canvas');
+      const img = wrap.querySelector('img');
+
+      if (canvas) {
+        const a = document.createElement('a');
+        a.download = `Bayramoglu_Masa_${tableNum}_QR.png`;
+        a.href = canvas.toDataURL('image/png');
+        a.click();
+      } else if (img) {
+        const a = document.createElement('a');
+        a.download = `Bayramoglu_Masa_${tableNum}_QR.png`;
+        a.href = img.src;
+        a.click();
+      }
+    }
+  </script>
+</body>
+</html>

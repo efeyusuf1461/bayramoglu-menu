@@ -1,0 +1,2018 @@
+{
+ "url": "http://localhost:3000",
+ "at": "2026-11-03T05:11:47.856Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.23,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.33,
+    0.3,
+    0.33,
+    0.33,
+    0.33,
+    0.29,
+    0.25
+   ],
+   "motion": {
+    "elements": 92,
+    "css": 92,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 10630,
+     "screens": 11.8,
+     "words": 482,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 185,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "chars": 29,
+     "lines": 3,
+     "size": 72,
+     "vw": 5,
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.32,
+     "top": 48,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "lines": 3,
+     "size": 72,
+     "font": "Barlow Condensed"
+    },
+    "headings": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "words": 4,
+      "chars": 29,
+      "lines": 3,
+      "size": 72,
+      "vw": 5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 48,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "GÖZLEME ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 546,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "SEPETİM",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 934,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WİFİ BİLGİLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 934,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "YARDIM",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 934,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "₺0",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.02,
+      "top": 1005,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "12345678",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow",
+      "weight": 600,
+      "tracking": 0.1,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.29,
+      "top": 1043,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "MAKARNA ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 3396,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "FETTUCCİNE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 6033,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "TOST ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 7929,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "WRAP",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 9718,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "ATIŞTIRMALIKLAR",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.32,
+      "top": 10130,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Barlow",
+       "share": 0.76,
+       "mono": false
+      },
+      {
+       "family": "Barlow Condensed",
+       "share": 0.24,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      13,
+      16,
+      20,
+      32,
+      72
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 72,
+      "vw": 5,
+      "font": "Barlow Condensed",
+      "text": "Bayramoğlu"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 2,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "İletişim",
+      "Sipariş"
+     ],
+     "upperShare": 0.1,
+     "centerShare": 0.09,
+     "smallText": 1
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0d1f14",
+     "bodyBgHsl": {
+      "h": 143,
+      "s": 0.41,
+      "l": 0.09
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d1f14",
+       "top": 0,
+       "hsl": {
+        "h": 143,
+        "s": 0.41,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#f0ebe2",
+       "top": 518,
+       "hsl": {
+        "h": 39,
+        "s": 0.32,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#e5dfd6",
+       "top": 3463,
+       "hsl": {
+        "h": 36,
+        "s": 0.22,
+        "l": 0.87
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1a120c",
+       "share": 0.69
+      },
+      {
+       "color": "#8b1a1a",
+       "share": 0.12
+      },
+      {
+       "color": "#f0ebe3",
+       "share": 0.09
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.04
+      },
+      {
+       "color": "#f0ebe2",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#0d1f14",
+      "hsl": {
+       "h": 143,
+       "s": 0.41,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Tümü",
+       "ratio": 1,
+       "need": 4.5,
+       "size": 13,
+       "fg": "#f0ebe2",
+       "bg": "#f0ebe2"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 0,
+     "radius": 10,
+     "height": 72,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 4,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 0
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 0
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 418,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "barlow",
+     "barlow condensed"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 10630,
+    "margins": {
+     "left": 488,
+     "right": 488
+    },
+    "sections": [],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "size": 72,
+      "top": 48,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 488,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.29,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 480,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.44,
+    0.67,
+    0.67,
+    0.67,
+    0.67,
+    0.58,
+    0.67,
+    0.67,
+    0.67,
+    0.63,
+    0.52
+   ],
+   "motion": {
+    "elements": 92,
+    "css": 92,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10570,
+     "screens": 10.3,
+     "words": 482,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 185,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "chars": 29,
+     "lines": 3,
+     "size": 61.4,
+     "vw": 8,
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.6,
+     "top": 48,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "lines": 3,
+     "size": 61.4,
+     "font": "Barlow Condensed"
+    },
+    "headings": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "words": 4,
+      "chars": 29,
+      "lines": 3,
+      "size": 61.4,
+      "vw": 8,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 48,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "GÖZLEME ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 517,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "SEPETİM",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 1058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WİFİ BİLGİLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 1058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "YARDIM",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 1058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "₺0",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 30.7,
+      "vw": 4,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.04,
+      "top": 1124,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "12345678",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Barlow",
+      "weight": 600,
+      "tracking": 0.1,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.55,
+      "top": 1162,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "MAKARNA ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 3361,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "FETTUCCİNE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 5994,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "TOST ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 7884,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "WRAP",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 9669,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "ATIŞTIRMALIKLAR",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 26.9,
+      "vw": 3.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.6,
+      "top": 10075,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Barlow",
+       "share": 0.76,
+       "mono": false
+      },
+      {
+       "family": "Barlow Condensed",
+       "share": 0.24,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      13,
+      16,
+      20,
+      27,
+      31,
+      32,
+      61
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 61.4,
+      "vw": 8,
+      "font": "Barlow Condensed",
+      "text": "Bayramoğlu"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 2,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "İletişim",
+      "Sipariş"
+     ],
+     "upperShare": 0.1,
+     "centerShare": 0.09,
+     "smallText": 1
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0d1f14",
+     "bodyBgHsl": {
+      "h": 143,
+      "s": 0.41,
+      "l": 0.09
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d1f14",
+       "top": 0,
+       "hsl": {
+        "h": 143,
+        "s": 0.41,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#f0ebe2",
+       "top": 489,
+       "hsl": {
+        "h": 39,
+        "s": 0.32,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#e5dfd6",
+       "top": 3424,
+       "hsl": {
+        "h": 36,
+        "s": 0.22,
+        "l": 0.87
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1a120c",
+       "share": 0.69
+      },
+      {
+       "color": "#8b1a1a",
+       "share": 0.12
+      },
+      {
+       "color": "#f0ebe3",
+       "share": 0.09
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.04
+      },
+      {
+       "color": "#f0ebe2",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#0d1f14",
+      "hsl": {
+       "h": 143,
+       "s": 0.41,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Tümü",
+       "ratio": 1,
+       "need": 4.5,
+       "size": 13,
+       "fg": "#f0ebe2",
+       "bg": "#f0ebe2"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 0,
+     "radius": 10,
+     "height": 72,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 4,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 0
+      },
+      {
+       "count": 4,
+       "iconTopped": true,
+       "rounded": false,
+       "top": 0
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 389,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "barlow",
+     "barlow condensed"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10570,
+    "margins": {
+     "left": 152,
+     "right": 152
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 389,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bayramoğlu",
+       "size": 61,
+       "tag": "h1"
+      },
+      "left": 152,
+      "right": 339,
+      "textLeft": 152,
+      "textRight": 339,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "main#menu-body.menu-body",
+      "tag": "main",
+      "top": 489,
+      "height": 9868,
+      "words": 401,
+      "media": 0,
+      "middle": 8,
+      "heading": {
+       "text": "Gözleme Çeşitleri",
+       "size": 27,
+       "tag": "div"
+      },
+      "left": 152,
+      "right": 152,
+      "textLeft": 152,
+      "textRight": 192,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.page-footer",
+      "tag": "footer",
+      "top": 10357,
+      "height": 213,
+      "words": 20,
+      "media": 0,
+      "middle": 52,
+      "heading": {
+       "text": "İletişim",
+       "size": 13,
+       "tag": "h3"
+      },
+      "left": 152,
+      "right": 219,
+      "textLeft": 152,
+      "textRight": 219,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "size": 61,
+      "top": 48,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 152,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.61,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0.93,
+    1,
+    1,
+    1,
+    1,
+    0.88
+   ],
+   "motion": {
+    "elements": 92,
+    "css": 92,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 10426,
+     "screens": 12.4,
+     "words": 482,
+     "img": 1,
+     "video": 0,
+     "canvas": 0,
+     "svg": 185,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "chars": 29,
+     "lines": 3,
+     "size": 44.8,
+     "vw": 11.5,
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "tracking": -0.03,
+     "leading": 0.92,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 28,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+     "words": 4,
+     "lines": 3,
+     "size": 44.8,
+     "font": "Barlow Condensed"
+    },
+    "headings": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "words": 4,
+      "chars": 29,
+      "lines": 3,
+      "size": 44.8,
+      "vw": 11.5,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.03,
+      "leading": 0.92,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 28,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "GÖZLEME ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 431,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "SEPETİM",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 878,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WİFİ BİLGİLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 878,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "YARDIM",
+      "words": 1,
+      "chars": 6,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 878,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "TOPLAM ₺0",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 25.6,
+      "vw": 6.6,
+      "font": "Barlow Condensed",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 923,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "12345678",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Barlow",
+      "weight": 600,
+      "tracking": 0.1,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 977,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "MAKARNA ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3274,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "FETTUCCİNE",
+      "words": 1,
+      "chars": 10,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5894,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "TOST ÇEŞİTLERİ",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 7772,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "WRAP",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9544,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "ATIŞTIRMALIKLAR",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 22.4,
+      "vw": 5.7,
+      "font": "Barlow Condensed",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9938,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Barlow",
+       "share": 0.76,
+       "mono": false
+      },
+      {
+       "family": "Barlow Condensed",
+       "share": 0.24,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      10,
+      11,
+      13,
+      16,
+      20,
+      22,
+      26,
+      32,
+      45
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": null,
+     "measureChars": null,
+     "max": {
+      "size": 44.8,
+      "vw": 11.5,
+      "font": "Barlow Condensed",
+      "text": "Bayramoğlu"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 2,
+     "microLabelShare": 0.005,
+     "microSamples": [
+      "İletişim",
+      "Sipariş"
+     ],
+     "upperShare": 0.1,
+     "centerShare": 0.09,
+     "smallText": 1
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0d1f14",
+     "bodyBgHsl": {
+      "h": 143,
+      "s": 0.41,
+      "l": 0.09
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0d1f14",
+       "top": 0,
+       "hsl": {
+        "h": 143,
+        "s": 0.41,
+        "l": 0.09
+       }
+      },
+      {
+       "color": "#f0ebe2",
+       "top": 411,
+       "hsl": {
+        "h": 39,
+        "s": 0.32,
+        "l": 0.91
+       }
+      },
+      {
+       "color": "#e5dfd6",
+       "top": 3332,
+       "hsl": {
+        "h": 36,
+        "s": 0.22,
+        "l": 0.87
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1a120c",
+       "share": 0.69
+      },
+      {
+       "color": "#8b1a1a",
+       "share": 0.12
+      },
+      {
+       "color": "#f0ebe3",
+       "share": 0.09
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.04
+      },
+      {
+       "color": "#f0ebe2",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#0d1f14",
+      "hsl": {
+       "h": 143,
+       "s": 0.41,
+       "l": 0.09
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": [
+      {
+       "text": "Tümü",
+       "ratio": 1,
+       "need": 4.5,
+       "size": 13,
+       "fg": "#f0ebe2",
+       "bg": "#f0ebe2"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 4,
+     "inHero": 0,
+     "radius": 10,
+     "height": 72,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": []
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 1,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 4,
+     "boxRadius": 20,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 311,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "barlow",
+     "barlow condensed"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 10426,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "header.hero",
+      "tag": "header",
+      "top": 0,
+      "height": 311,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bayramoğlu",
+       "size": 45,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 99,
+      "textLeft": 20,
+      "textRight": 99,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "main#menu-body.menu-body",
+      "tag": "main",
+      "top": 411,
+      "height": 9825,
+      "words": 401,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Gözleme Çeşitleri",
+       "size": 22,
+       "tag": "div"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.page-footer",
+      "tag": "footer",
+      "top": 10237,
+      "height": 189,
+      "words": 20,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "İletişim",
+       "size": 13,
+       "tag": "h3"
+      },
+      "left": 20,
+      "right": 30,
+      "textLeft": 20,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BAYRAMOĞLU GÖZLEME VE MAKARNA",
+      "size": 45,
+      "top": 28,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "Fettuccine",
+      "side": "right",
+      "px": 0
+     }
+    ],
+    "edges": [
+     {
+      "x": 20,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 3,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"BAYRAMOĞLU GÖZLEME VE MAKARNA\" → 3 lines (4 words, 72px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "2 tiny uppercase letter-spaced label(s): \"İletişim\", \"Sipariş\"",
+   "fix": "Prefer sentence case at body size.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "2 row(s) of identical cards each topped with a small icon (4, 4 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (section #f0ebe2, text #f0ebe3, text #f0ebe2).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"Tümü\" 1:1 (#f0ebe2 on #f0ebe2)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "first-action",
+   "width": 1440,
+   "message": "No visible button in the first screen.",
+   "fix": "Give the one primary action a real button in the first screen (a filled or solid-bordered control, 44px or taller), not only a link in the navigation.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "small-text",
+   "width": 1440,
+   "message": "1 text block(s) under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "hero-void",
+   "width": 1440,
+   "message": "29% of the first screen is one empty block (480×780px at 0,120).",
+   "fix": "Place the void on purpose or fill it: move the picture, the film or one fact into it, grow the headline to meet it, or shrink the screen to its content. A void reads as placed only when something closes it on the far side and it is the screen's one rest."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"BAYRAMOĞLU\" (screen 1, 100% hidden); \"GÖZLEME\" (screen 1, 100% hidden); \"VE MAKARNA\" (screen 1, 100% hidden); \"GÖZLEME ÇEŞİTLERİ\" (screen 1, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"BAYRAMOĞLU GÖZLEME VE MAKARNA\" → 3 lines (4 words, 61.4px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "1 headline(s) wrap past two lines at 390px: \"BAYRAMOĞLU GÖZLEME VE MAKARNA\" → 3 lines (4 words, 44.8px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 390,
+   "message": "1 text block(s) sit within 12px of the screen edge: \"Fettuccine\" (0px from the right)",
+   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\Yusuf\\Desktop\\QR MENU\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

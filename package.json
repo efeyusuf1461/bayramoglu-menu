@@ -1,0 +1,12 @@
+{
+  "name": "bayramoglu-qr-menu",
+  "version": "1.0.0",
+  "description": "Bayramoğlu Gözleme ve Makarna - QR Menü Sitesi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Bayramoğlu",
+  "license": "UNLICENSED"
+}
