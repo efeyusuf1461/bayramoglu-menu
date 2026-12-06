@@ -1023,11 +1023,11 @@
       margin-bottom: 10px;
     }
 
-    /* ── 3-OPTION GATEWAY SCREEN ── */
+    /* ── 3-OPTION GATEWAY SCREEN (APPETIZING BISTRO) ── */
     .gateway-view {
-      max-width: 680px;
+      max-width: 640px;
       margin: 0 auto;
-      padding: 28px 16px 60px;
+      padding: 20px 16px 64px;
       animation: fadeSlideUp .35s ease;
     }
     @keyframes fadeSlideUp {
@@ -1035,18 +1035,24 @@
       to { opacity: 1; transform: translateY(0); }
     }
     .gateway-hero {
+      background: radial-gradient(circle at 50% 20%, #1e4529 0%, #0a1f12 100%);
+      border-radius: 24px;
+      padding: 26px 20px 24px;
       text-align: center;
-      margin-bottom: 26px;
+      margin-bottom: 20px;
+      color: #ffffff;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      box-shadow: 0 12px 32px rgba(10, 31, 18, 0.22);
     }
     .gateway-logo-ring {
-      width: 84px;
-      height: 84px;
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
-      border: 3px solid var(--accent-gold);
+      border: 2.5px solid var(--accent-gold);
       padding: 3px;
-      margin: 0 auto 14px;
+      margin: 0 auto 12px;
       background: var(--primary-dark);
-      box-shadow: 0 8px 28px rgba(10,31,18,0.2);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
     }
     .gateway-logo-ring img {
       width: 100%;
@@ -1056,92 +1062,132 @@
     }
     .gateway-title {
       font-family: var(--font-serif);
-      font-size: 28px;
-      font-weight: 900;
-      color: var(--primary-dark);
+      font-size: 27px;
+      font-weight: 800;
+      color: #ffffff;
       margin-bottom: 6px;
-      letter-spacing: -0.3px;
+      letter-spacing: -0.2px;
     }
     .gateway-sub {
-      font-size: 14px;
-      color: var(--text-muted);
-      max-width: 460px;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 440px;
       margin: 0 auto;
     }
     .gateway-cards-stack {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
     .gateway-card {
       position: relative;
       display: flex;
       align-items: center;
-      gap: 16px;
-      padding: 22px 20px;
-      border-radius: 22px;
+      gap: 14px;
+      padding: 18px 20px;
+      border-radius: 20px;
       background: #ffffff;
       border: 2px solid var(--border);
       box-shadow: var(--shadow-md);
       cursor: pointer;
       text-align: left;
-      transition: all .25s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform .22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .22s ease;
       overflow: hidden;
+      width: 100%;
     }
     .gateway-card:hover, .gateway-card:active {
-      transform: translateY(-3px) scale(1.01);
+      transform: translateY(-3px);
       box-shadow: var(--shadow-lg);
     }
     .gateway-card-whatsapp {
-      background: linear-gradient(135deg, #103a24 0%, #195e39 100%);
+      background: linear-gradient(135deg, #0d3b23 0%, #157342 100%);
       border-color: #25d366;
       color: #ffffff;
     }
-    .gateway-card-whatsapp .gw-title { color: #ffffff; }
-    .gateway-card-whatsapp .gw-sub { color: rgba(255,255,255,0.85); }
-    .gateway-card-whatsapp .gw-badge {
-      background: #25d366;
-      color: #072413;
-    }
-    .gateway-card-crispypo {
-      background: linear-gradient(135deg, #fffdf9 0%, #fff4e0 100%);
-      border-color: #e67e22;
-    }
-    .gateway-card-crispypo .gw-badge {
-      background: #e67e22;
-      color: #ffffff;
-    }
-    .gateway-card-bayramoglu {
-      background: linear-gradient(135deg, #ffffff 0%, #f1f7f2 100%);
-      border-color: var(--accent-gold);
-    }
-    .gateway-card-bayramoglu .gw-badge {
-      background: var(--primary-dark);
-      color: var(--accent-gold);
-    }
+    .gateway-card-whatsapp .gw-title { color: #ffffff; font-family: var(--font-sans); font-size: 18px; }
+    .gateway-card-whatsapp .gw-sub { color: rgba(255,255,255,0.88); }
+    .gateway-card-whatsapp .gw-badge { background: #25d366; color: #062814; }
     .gw-icon-box {
-      width: 64px;
-      height: 64px;
-      border-radius: 18px;
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 34px;
+      font-size: 28px;
       flex-shrink: 0;
       background: rgba(255,255,255,0.16);
-      box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
     }
-    .gateway-card-crispypo .gw-icon-box { background: rgba(230,126,34,0.14); }
-    .gateway-card-bayramoglu .gw-icon-box { background: rgba(20,51,29,0.08); }
-    .gw-content {
-      flex: 1;
-      min-width: 0;
+
+    /* Mouth-watering full-bleed photo banner cards for CrispyPo & Bayramoglu */
+    .gateway-card-photo {
+      min-height: 148px;
+      padding: 20px;
+      border: 2px solid rgba(212, 175, 55, 0.45);
+      background-color: #14281b;
+      align-items: flex-end;
     }
+    .gateway-card-photo .gw-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .45s ease;
+      z-index: 0;
+    }
+    .gateway-card-photo:hover .gw-bg-img {
+      transform: scale(1.06);
+    }
+    .gateway-card-photo .gw-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(10, 26, 16, 0.92) 0%, rgba(10, 26, 16, 0.72) 55%, rgba(10, 26, 16, 0.25) 100%);
+      z-index: 1;
+    }
+    .gateway-card-crispypo .gw-scrim {
+      background: linear-gradient(90deg, rgba(28, 16, 6, 0.92) 0%, rgba(28, 16, 6, 0.72) 55%, rgba(28, 16, 6, 0.22) 100%);
+    }
+    .gateway-card-photo .gw-content {
+      position: relative;
+      z-index: 2;
+    }
+    .gateway-card-photo .gw-title {
+      color: #ffffff;
+      font-size: 21px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.45);
+    }
+    .gateway-card-photo .gw-sub {
+      color: rgba(255,255,255,0.88);
+      max-width: 360px;
+    }
+    .gateway-card-crispypo .gw-badge {
+      background: linear-gradient(135deg, #f39c12, #d35400);
+      color: #ffffff;
+    }
+    .gateway-card-bayramoglu .gw-badge {
+      background: linear-gradient(135deg, #d4af37, #b8972e);
+      color: #0a1f12;
+    }
+    .gateway-card-photo .gw-cta-pill {
+      position: relative;
+      z-index: 2;
+      background: rgba(255, 255, 255, 0.95);
+      color: #0a1f12;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .gw-content { flex: 1; min-width: 0; }
     .gw-badge {
       display: inline-block;
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 800;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
       padding: 3px 9px;
       border-radius: 999px;
       margin-bottom: 6px;
@@ -1156,7 +1202,7 @@
       margin-bottom: 4px;
     }
     .gw-sub {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text-muted);
       line-height: 1.4;
     }
@@ -1170,10 +1216,6 @@
       font-size: 18px;
       font-weight: 800;
       flex-shrink: 0;
-      background: rgba(0,0,0,0.06);
-      color: var(--primary-dark);
-    }
-    .gateway-card-whatsapp .gw-arrow {
       background: rgba(255,255,255,0.2);
       color: #ffffff;
     }
@@ -1275,11 +1317,11 @@
         <img src="images/logo.png" alt="Logo" onerror="this.src='images/logo_candidate.png'">
       </div>
       <div class="hero-badge-row" style="margin-bottom:10px">
-        <div class="status-badge" style="background:rgba(39,174,96,0.12);color:#1e8449;border-color:rgba(39,174,96,0.35)">
+        <div class="status-badge" >
           <div class="status-badge-dot"></div>
           <span>Açık • Servis Aktif</span>
         </div>
-        <div class="rating-badge" id="gatewayRatingBadge" style="background:rgba(212,175,55,0.15);color:#8a6d12">
+        <div class="rating-badge" id="gatewayRatingBadge" >
           <span>⭐ 4.9 (1.200+ Yorum)</span>
         </div>
       </div>
@@ -1708,66 +1750,68 @@
 
       const defaultButtons = [
         {
-          id: 'whatsapp',
-          type: 'whatsapp',
+          id: 'whatsapp', type: 'whatsapp',
           title: 'WhatsApp Hızlı Sipariş Ver',
           subtitle: 'Direkt hattımızdan hızlıca siparişinizi iletin veya bilgi alın',
-          badge: 'HIZLI İLETİŞİM',
-          icon: '💬',
+          badge: 'HIZLI İLETİŞİM', icon: '💬',
           phone: (MENU_DATA.restaurant && MENU_DATA.restaurant.phone1) || '0541 553 77 58',
-          message: 'Merhaba, hızlı sipariş vermek istiyorum.',
-          enabled: true
+          message: 'Merhaba, hızlı sipariş vermek istiyorum.', enabled: true
         },
         {
-          id: 'crispypo',
-          type: 'menu',
-          menuGroup: 'crispypo',
+          id: 'crispypo', type: 'menu', menuGroup: 'crispypo',
           title: 'CrispyPo Chicken Burger',
           subtitle: 'Çıtır tavuk burgerler, özel soslar, menüler ve atıştırmalıklar',
-          badge: 'CHICKEN BURGER',
-          icon: '🍔',
-          enabled: true
+          badge: 'CHICKEN BURGER', icon: '🍔', enabled: true
         },
         {
-          id: 'bayramoglu',
-          type: 'menu',
-          menuGroup: 'bayramoglu',
+          id: 'bayramoglu', type: 'menu', menuGroup: 'bayramoglu',
           title: 'Bayramoğlu Gözleme ve Makarna',
           subtitle: 'El açması gözlemeler, taze makarnalar, tost ve wrap çeşitleri',
-          badge: 'GÖZLEME & MAKARNA',
-          icon: '🥙',
-          enabled: true
+          badge: 'GÖZLEME & MAKARNA', icon: '🥙', enabled: true
         }
       ];
+
+      const brandBgImages = {
+        crispypo: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80',
+        bayramoglu: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=80'
+      };
 
       const buttons = (gw.buttons && gw.buttons.length) ? gw.buttons : defaultButtons;
       buttons.filter(b => b.enabled !== false).forEach((btn, idx) => {
         const card = document.createElement('button');
         card.type = 'button';
-        let variantClass = 'gateway-card-bayramoglu';
-        if (btn.type === 'whatsapp') variantClass = 'gateway-card-whatsapp';
-        else if (btn.menuGroup === 'crispypo') variantClass = 'gateway-card-crispypo';
 
-        card.className = `gateway-card ${variantClass}`;
-
-        let countText = '';
-        if (btn.type === 'menu' && btn.menuGroup) {
+        if (btn.type === 'whatsapp') {
+          card.className = 'gateway-card gateway-card-whatsapp';
+          card.innerHTML = `
+            <div class="gw-icon-box">${btn.icon || '💬'}</div>
+            <div class="gw-content">
+              <span class="gw-badge">${btn.badge || 'HIZLI İLETİŞİM'}</span>
+              <div class="gw-title">${btn.title}</div>
+              <div class="gw-sub">${btn.subtitle || ''}</div>
+            </div>
+            <div class="gw-arrow">↗</div>
+          `;
+        } else {
+          const isCrispy = btn.menuGroup === 'crispypo';
+          card.className = `gateway-card gateway-card-photo ${isCrispy ? 'gateway-card-crispypo' : 'gateway-card-bayramoglu'}`;
           const catIds = new Set((MENU_DATA.categories || [])
             .filter(c => (c.menuGroup || 'bayramoglu') === btn.menuGroup)
             .map(c => typeof c === 'string' ? c : c.id));
           const pCount = (MENU_DATA.products || []).filter(p => p.active !== false && catIds.has(p.category)).length;
-          countText = ` • ${pCount} çeşit`;
-        }
+          const bgUrl = brandBgImages[btn.menuGroup] || brandBgImages.bayramoglu;
 
-        card.innerHTML = `
-          <div class="gw-icon-box">${btn.icon || '🍽️'}</div>
-          <div class="gw-content">
-            <span class="gw-badge">${btn.badge || (idx + 1) + '. SEÇENEK'}${countText}</span>
-            <div class="gw-title">${btn.title}</div>
-            <div class="gw-sub">${btn.subtitle || ''}</div>
-          </div>
-          <div class="gw-arrow">${btn.type === 'whatsapp' ? '↗' : '→'}</div>
-        `;
+          card.innerHTML = `
+            <img src="${bgUrl}" alt="${btn.title}" class="gw-bg-img">
+            <div class="gw-scrim"></div>
+            <div class="gw-content">
+              <span class="gw-badge">${btn.icon || ''} ${btn.badge || (idx + 1) + '. SEÇENEK'} • ${pCount} Çeşit</span>
+              <div class="gw-title">${btn.title}</div>
+              <div class="gw-sub">${btn.subtitle || ''}</div>
+            </div>
+            <div class="gw-cta-pill">Menüyü Aç →</div>
+          `;
+        }
 
         card.onclick = () => {
           playChime('pop');
