@@ -799,6 +799,9 @@
         <a class="nav-item" data-page="categories" onclick="showPage('categories')">
           <span>📂</span> <span>Kategoriler</span>
         </a>
+        <a class="nav-item" data-page="gateway" onclick="showPage('gateway')">
+          <span>🎯</span> <span>3 Buton & Karşılama</span>
+        </a>
 
         <div class="nav-group-label">Sistem & Yedek</div>
         <a class="nav-item" data-page="backups" onclick="showPage('backups')">
@@ -924,6 +927,11 @@
           <div class="table-controls-card">
             <div class="filter-left-group">
               <input type="text" id="adminSearchInput" class="search-input-admin" placeholder="Ürün ara..." oninput="handleAdminSearch(this.value)">
+              <select id="adminMenuGroupFilter" class="select-admin" onchange="renderProductsTable()">
+                <option value="all">Tüm Menü Butonları</option>
+                <option value="crispypo">🍔 CrispyPo Chicken Burger</option>
+                <option value="bayramoglu">🥙 Bayramoğlu Gözleme & Makarna</option>
+              </select>
               <select id="adminCatFilter" class="select-admin" onchange="renderProductsTable()">
                 <option value="all">Tüm Kategoriler</option>
               </select>
@@ -984,6 +992,7 @@
                   <th style="width:60px">Sıra</th>
                   <th>İkon</th>
                   <th>Kategori Adı</th>
+                  <th>Menü Butonu</th>
                   <th>Ürün Sayısı</th>
                   <th style="text-align:right">İşlemler</th>
                 </tr>
@@ -992,6 +1001,121 @@
                 <!-- Injected by JS -->
               </tbody>
             </table>
+          </div>
+        </div>
+
+                <!-- ── PAGE: GATEWAY (3 BUTTONS CUSTOMIZATION) ── -->
+        <div class="admin-page" id="page-gateway">
+          <div style="background:#fff;border-radius:var(--radius-lg);padding:24px;border:1px solid var(--border);max-width:900px;box-shadow:var(--shadow-sm)">
+            <h2 class="topbar-title" style="font-size:19px;margin-bottom:6px">🎯 3 Seçenekli QR Karşılama Ekranı Ayarları</h2>
+            <p style="font-size:13px;color:var(--text-muted);margin-bottom:20px">Müşteriler QR kodu okuttuğunda karşılarına çıkan 3 ana butonun başlıklarını, açıklamalarını, WhatsApp mesajını ve görünürlüğünü buradan özelleştirebilirsiniz.</p>
+
+            <form onsubmit="handleSaveGateway(event)">
+              <div class="form-row-2" style="margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--border)">
+                <div class="form-group" style="margin-bottom:0">
+                  <label class="form-label">Karşılama Ana Başlığı</label>
+                  <input type="text" id="gwHeadline" class="form-control" placeholder="Hoş Geldiniz">
+                </div>
+                <div class="form-group" style="margin-bottom:0">
+                  <label class="form-label">Karşılama Alt Açıklaması</label>
+                  <input type="text" id="gwSubheadline" class="form-control" placeholder="Sipariş vermek için bir seçenek seçin">
+                </div>
+              </div>
+
+              <!-- Button 1: WhatsApp -->
+              <div style="background:#f3faf5;border:1px solid #ccebd7;border-radius:var(--radius-md);padding:16px;margin-bottom:16px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                  <strong style="color:#14331d;font-size:15px">1. Buton — 💬 WhatsApp Hızlı Sipariş</strong>
+                  <label style="font-size:12.5px;font-weight:700"><input type="checkbox" id="gwBtn1Enabled" checked> Aktif</label>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="form-label">Buton Başlığı</label>
+                    <input type="text" id="gwBtn1Title" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Rozet (Badge)</label>
+                    <input type="text" id="gwBtn1Badge" class="form-control">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Alt Açıklama</label>
+                  <input type="text" id="gwBtn1Sub" class="form-control">
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">WhatsApp Telefon Numarası</label>
+                    <input type="tel" id="gwBtn1Phone" class="form-control" placeholder="0541 553 77 58">
+                  </div>
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">Hazır WhatsApp Mesajı</label>
+                    <input type="text" id="gwBtn1Msg" class="form-control" placeholder="Merhaba, hızlı sipariş vermek istiyorum.">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Button 2: CrispyPo -->
+              <div style="background:#fffaf2;border:1px solid #f5d8a8;border-radius:var(--radius-md);padding:16px;margin-bottom:16px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                  <strong style="color:#9c5300;font-size:15px">2. Buton — 🍔 CrispyPo Chicken Burger</strong>
+                  <label style="font-size:12.5px;font-weight:700"><input type="checkbox" id="gwBtn2Enabled" checked> Aktif</label>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="form-label">Buton Başlığı</label>
+                    <input type="text" id="gwBtn2Title" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Rozet (Badge)</label>
+                    <input type="text" id="gwBtn2Badge" class="form-control">
+                  </div>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">Alt Açıklama</label>
+                    <input type="text" id="gwBtn2Sub" class="form-control">
+                  </div>
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">İkon / Emoji</label>
+                    <input type="text" id="gwBtn2Icon" class="form-control" maxlength="4">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Button 3: Bayramoğlu -->
+              <div style="background:#f6faf7;border:1px solid #d5e4d8;border-radius:var(--radius-md);padding:16px;margin-bottom:18px">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+                  <strong style="color:#14331d;font-size:15px">3. Buton — 🥙 Bayramoğlu Gözleme ve Makarna</strong>
+                  <label style="font-size:12.5px;font-weight:700"><input type="checkbox" id="gwBtn3Enabled" checked> Aktif</label>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label class="form-label">Buton Başlığı</label>
+                    <input type="text" id="gwBtn3Title" class="form-control">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Rozet (Badge)</label>
+                    <input type="text" id="gwBtn3Badge" class="form-control">
+                  </div>
+                </div>
+                <div class="form-row-2">
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">Alt Açıklama</label>
+                    <input type="text" id="gwBtn3Sub" class="form-control">
+                  </div>
+                  <div class="form-group" style="margin-bottom:0">
+                    <label class="form-label">İkon / Emoji</label>
+                    <input type="text" id="gwBtn3Icon" class="form-control" maxlength="4">
+                  </div>
+                </div>
+              </div>
+
+              <div style="text-align:right">
+                <button type="submit" class="btn btn-gold" style="padding:12px 28px;font-size:14px">
+                  <span>💾</span> <span>Karşılama Butonlarını Kaydet</span>
+                </button>
+              </div>
+            </form>
           </div>
         </div>
 
@@ -1215,6 +1339,13 @@
           <label class="form-label">İkon / Emoji</label>
           <input type="text" id="editCatIcon" class="form-control" placeholder="🍝" maxlength="4">
         </div>
+        <div class="form-group">
+          <label class="form-label">Hangi Menü Butonuna Ait?</label>
+          <select id="editCatMenuGroup" class="form-control">
+            <option value="crispypo">🍔 CrispyPo Chicken Burger</option>
+            <option value="bayramoglu">🥙 Bayramoğlu Gözleme ve Makarna</option>
+          </select>
+        </div>
       </div>
       <div class="modal-foot">
         <button class="btn btn-secondary" onclick="closeModal('categoryModal')">İptal</button>
@@ -1248,7 +1379,13 @@
       "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80",
       "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
       "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80",
-      "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80"
+      "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1615557960916-5f4791effe9d?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+      "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=600&q=80"
     ];
 
     // Auth & Init
@@ -1332,6 +1469,7 @@
       renderProductsTable();
       renderCategoriesTable();
       loadSettingsForm();
+      loadGatewayForm();
       loadBackupsList();
     }
 
@@ -1440,8 +1578,9 @@
         const name = typeof c === 'string' ? c : c.name;
         const icon = (typeof c === 'object' && c.icon) ? c.icon : '🍽️';
 
-        filterSel.innerHTML += `<option value="${id}">${icon} ${name}</option>`;
-        modalSel.innerHTML += `<option value="${id}">${icon} ${name}</option>`;
+        const grp = (typeof c === 'object' && c.menuGroup === 'crispypo') ? 'CrispyPo' : 'Bayramoğlu';
+        filterSel.innerHTML += `<option value="${id}">${icon} ${name} (${grp})</option>`;
+        modalSel.innerHTML += `<option value="${id}">${icon} ${name} (${grp})</option>`;
       });
     }
 
@@ -1455,6 +1594,7 @@
       const tbody = document.getElementById('productsTableBody');
       tbody.innerHTML = '';
 
+      const groupFilter = document.getElementById('adminMenuGroupFilter') ? document.getElementById('adminMenuGroupFilter').value : 'all';
       const catFilter = document.getElementById('adminCatFilter').value;
       const statusFilter = document.getElementById('adminStatusFilter').value;
 
@@ -1462,6 +1602,12 @@
 
       if (ADMIN_SEARCH) {
         list = list.filter(p => p.name.toLowerCase().includes(ADMIN_SEARCH));
+      }
+      if (groupFilter !== 'all') {
+        const grpCatIds = new Set((MENU.categories || [])
+          .filter(c => (c.menuGroup || 'bayramoglu') === groupFilter)
+          .map(c => typeof c === 'string' ? c : c.id));
+        list = list.filter(p => grpCatIds.has(p.category));
       }
       if (catFilter !== 'all') {
         list = list.filter(p => p.category === catFilter);
@@ -1475,7 +1621,12 @@
       const cats = MENU.categories || [];
       const getCatName = id => {
         const c = cats.find(x => (typeof x === 'string' ? x : x.id) === id);
-        return c ? (typeof c === 'string' ? c : `${c.icon || ''} ${c.name}`) : id;
+        if (!c) return id;
+        const isCrispy = (typeof c === 'object' && c.menuGroup === 'crispypo');
+        const badge = isCrispy
+          ? '<span style="font-size:10px;background:#fff3e0;color:#d35400;padding:2px 6px;border-radius:4px;font-weight:800;margin-left:4px">🍔 CrispyPo</span>'
+          : '<span style="font-size:10px;background:#eafaf1;color:#14331d;padding:2px 6px;border-radius:4px;font-weight:800;margin-left:4px">🥙 Bayramoğlu</span>';
+        return (typeof c === 'string' ? c : `${c.icon || ''} ${c.name}`) + '<br>' + badge;
       };
 
       list.forEach(p => {
@@ -1758,11 +1909,15 @@
         const icon = (typeof c === 'object' && c.icon) ? c.icon : '🍽️';
         const count = (MENU.products || []).filter(p => p.category === id).length;
 
+        const grp = (typeof c === 'object' && c.menuGroup === 'crispypo')
+          ? '<span style="font-size:11.5px;background:#fff3e0;color:#d35400;padding:4px 10px;border-radius:999px;font-weight:800">🍔 CrispyPo Chicken Burger</span>'
+          : '<span style="font-size:11.5px;background:#eafaf1;color:#14331d;padding:4px 10px;border-radius:999px;font-weight:800">🥙 Bayramoğlu Gözleme</span>';
         const tr = document.createElement('tr');
         tr.innerHTML = `
           <td><b>${idx + 1}</b></td>
           <td style="font-size:20px">${icon}</td>
           <td><span style="font-weight:800;color:var(--primary-dark)">${name}</span></td>
+          <td>${grp}</td>
           <td>${count} adet ürün</td>
           <td style="text-align:right">
             <button class="btn btn-secondary" onclick="moveCategory(${idx}, -1)" ${idx === 0 ? 'disabled' : ''} style="padding:4px 8px">▲</button>
@@ -1790,6 +1945,7 @@
       document.getElementById('editCatId').value = '';
       document.getElementById('editCatName').value = '';
       document.getElementById('editCatIcon').value = '🍽️';
+      document.getElementById('editCatMenuGroup').value = 'crispypo';
       openModal('categoryModal');
     }
 
@@ -1800,6 +1956,7 @@
       document.getElementById('editCatId').value = id;
       document.getElementById('editCatName').value = typeof c === 'string' ? c : c.name;
       document.getElementById('editCatIcon').value = (typeof c === 'object' && c.icon) ? c.icon : '🍽️';
+      document.getElementById('editCatMenuGroup').value = (typeof c === 'object' && c.menuGroup) ? c.menuGroup : 'bayramoglu';
       openModal('categoryModal');
     }
 
@@ -1807,6 +1964,7 @@
       const id = document.getElementById('editCatId').value;
       const name = document.getElementById('editCatName').value.trim();
       const icon = document.getElementById('editCatIcon').value.trim() || '🍽️';
+      const menuGroup = document.getElementById('editCatMenuGroup').value || 'bayramoglu';
 
       if (!name) return;
 
@@ -1815,15 +1973,16 @@
         if (c) {
           if (typeof c === 'string') {
             const idx = MENU.categories.indexOf(c);
-            MENU.categories[idx] = { id, name, icon };
+            MENU.categories[idx] = { id, name, icon, menuGroup };
           } else {
             c.name = name;
             c.icon = icon;
+            c.menuGroup = menuGroup;
           }
         }
       } else {
         const newId = name.toLowerCase().replace(/[^a-z0-9]/g, '_') + '_' + Date.now();
-        MENU.categories.push({ id: newId, name, icon });
+        MENU.categories.push({ id: newId, name, icon, menuGroup });
       }
 
       closeModal('categoryModal');
@@ -1885,6 +2044,81 @@
       }
     }
 
+    // ── GATEWAY (3 BUTTONS) SETTINGS ──
+    function loadGatewayForm() {
+      const gw = MENU.gateway || {};
+      document.getElementById('gwHeadline').value = gw.headline || 'Hoş Geldiniz';
+      document.getElementById('gwSubheadline').value = gw.subheadline || 'Sipariş vermek veya menüyü incelemek için aşağıdan bir seçenek seçin';
+
+      const btns = gw.buttons || [];
+      const b1 = btns.find(b => b.type === 'whatsapp') || {};
+      const b2 = btns.find(b => b.menuGroup === 'crispypo') || {};
+      const b3 = btns.find(b => b.menuGroup === 'bayramoglu') || {};
+
+      document.getElementById('gwBtn1Enabled').checked = b1.enabled !== false;
+      document.getElementById('gwBtn1Title').value = b1.title || 'WhatsApp Hızlı Sipariş Ver';
+      document.getElementById('gwBtn1Badge').value = b1.badge || 'HIZLI İLETİŞİM';
+      document.getElementById('gwBtn1Sub').value = b1.subtitle || 'Direkt hattımızdan hızlıca siparişinizi iletin veya bilgi alın';
+      document.getElementById('gwBtn1Phone').value = b1.phone || (MENU.restaurant && MENU.restaurant.phone1) || '0541 553 77 58';
+      document.getElementById('gwBtn1Msg').value = b1.message || 'Merhaba, hızlı sipariş vermek istiyorum.';
+
+      document.getElementById('gwBtn2Enabled').checked = b2.enabled !== false;
+      document.getElementById('gwBtn2Title').value = b2.title || 'CrispyPo Chicken Burger';
+      document.getElementById('gwBtn2Badge').value = b2.badge || 'CHICKEN BURGER';
+      document.getElementById('gwBtn2Sub').value = b2.subtitle || 'Çıtır tavuk burgerler, özel soslar, menüler ve atıştırmalıklar';
+      document.getElementById('gwBtn2Icon').value = b2.icon || '🍔';
+
+      document.getElementById('gwBtn3Enabled').checked = b3.enabled !== false;
+      document.getElementById('gwBtn3Title').value = b3.title || 'Bayramoğlu Gözleme ve Makarna';
+      document.getElementById('gwBtn3Badge').value = b3.badge || 'GÖZLEME & MAKARNA';
+      document.getElementById('gwBtn3Sub').value = b3.subtitle || 'El açması gözlemeler, taze makarnalar, tost ve wrap çeşitleri';
+      document.getElementById('gwBtn3Icon').value = b3.icon || '🥙';
+    }
+
+    function handleSaveGateway(e) {
+      if (e) e.preventDefault();
+      MENU.gateway = {
+        enabled: true,
+        headline: document.getElementById('gwHeadline').value.trim() || 'Hoş Geldiniz',
+        subheadline: document.getElementById('gwSubheadline').value.trim(),
+        buttons: [
+          {
+            id: 'whatsapp',
+            type: 'whatsapp',
+            title: document.getElementById('gwBtn1Title').value.trim() || 'WhatsApp Hızlı Sipariş Ver',
+            subtitle: document.getElementById('gwBtn1Sub').value.trim(),
+            badge: document.getElementById('gwBtn1Badge').value.trim() || 'HIZLI İLETİŞİM',
+            icon: '💬',
+            phone: document.getElementById('gwBtn1Phone').value.trim() || '0541 553 77 58',
+            message: document.getElementById('gwBtn1Msg').value.trim() || 'Merhaba, hızlı sipariş vermek istiyorum.',
+            enabled: document.getElementById('gwBtn1Enabled').checked
+          },
+          {
+            id: 'crispypo',
+            type: 'menu',
+            menuGroup: 'crispypo',
+            title: document.getElementById('gwBtn2Title').value.trim() || 'CrispyPo Chicken Burger',
+            subtitle: document.getElementById('gwBtn2Sub').value.trim(),
+            badge: document.getElementById('gwBtn2Badge').value.trim() || 'CHICKEN BURGER',
+            icon: document.getElementById('gwBtn2Icon').value.trim() || '🍔',
+            enabled: document.getElementById('gwBtn2Enabled').checked
+          },
+          {
+            id: 'bayramoglu',
+            type: 'menu',
+            menuGroup: 'bayramoglu',
+            title: document.getElementById('gwBtn3Title').value.trim() || 'Bayramoğlu Gözleme ve Makarna',
+            subtitle: document.getElementById('gwBtn3Sub').value.trim(),
+            badge: document.getElementById('gwBtn3Badge').value.trim() || 'GÖZLEME & MAKARNA',
+            icon: document.getElementById('gwBtn3Icon').value.trim() || '🥙',
+            enabled: document.getElementById('gwBtn3Enabled').checked
+          }
+        ]
+      };
+      saveMenuToServer();
+      showToast('✅ 3 Buton ve Karşılama Ekranı ayarları kaydedildi!');
+    }
+
     // ── RESTAURANT SETTINGS ──
     function loadSettingsForm() {
       const r = MENU.restaurant || {};
@@ -1935,6 +2169,7 @@
         'calls': 'Masa Çağrıları ve İstekler',
         'products': 'Ürün Yönetimi',
         'categories': 'Kategori Yönetimi',
+        'gateway': '3 Buton & Karşılama Ekranı',
         'backups': 'Sistem Yedekleme',
         'settings': 'Restoran & QR Ayarları'
       };

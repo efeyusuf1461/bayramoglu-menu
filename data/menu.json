@@ -27,37 +27,71 @@
       "id": "gozleme",
       "name": "Gözleme Çeşitleri",
       "icon": "🥙",
-      "color": "#4a7c59"
+      "color": "#4a7c59",
+      "menuGroup": "bayramoglu"
     },
     {
       "id": "makarna",
       "name": "Makarna Çeşitleri",
       "icon": "🍝",
-      "color": "#8B4513"
+      "color": "#8B4513",
+      "menuGroup": "bayramoglu"
     },
     {
       "id": "fettuccine",
       "name": "Fettuccine",
       "icon": "🍜",
-      "color": "#c0392b"
+      "color": "#c0392b",
+      "menuGroup": "bayramoglu"
     },
     {
       "id": "tost",
       "name": "Tost Çeşitleri",
       "icon": "🍞",
-      "color": "#d35400"
+      "color": "#d35400",
+      "menuGroup": "bayramoglu"
     },
     {
       "id": "wrap",
       "name": "Wrap",
       "icon": "🌯",
-      "color": "#27ae60"
+      "color": "#27ae60",
+      "menuGroup": "bayramoglu"
     },
     {
       "id": "atistirmalik",
       "name": "Atıştırmalıklar",
       "icon": "🥟",
-      "color": "#8e44ad"
+      "color": "#8e44ad",
+      "menuGroup": "bayramoglu"
+    },
+    {
+      "id": "crispy_burger",
+      "name": "CrispyPo Chicken Burgerler",
+      "icon": "🍔",
+      "color": "#d35400",
+      "menuGroup": "crispypo"
+    },
+    {
+      "id": "crispy_menu",
+      "name": "Avantajlı Burger Menüler",
+      "icon": "🍟",
+      "color": "#e67e22",
+      "menuGroup": "crispypo"
+    },
+    {
+      "id": "crispy_chicken",
+      "name": "Çıtır Tavuk & Tenders",
+      "icon": "🍗",
+      "color": "#c0392b",
+      "menuGroup": "crispypo"
+    },
+    {
+      "id": "crispy_drinks",
+      "name": "İçecekler & Soslar",
+      "icon": "🥤",
+      "color": "#2980b9",
+      "menuGroup": "crispypo"
     }
   ],
   "products": [
@@ -1130,6 +1164,176 @@
       "featured": false,
       "active": true,
       "tags": []
+    },
+    {
+      "id": "cp_b1",
+      "category": "crispy_burger",
+      "name": "CrispyPo Classic Chicken Burger",
+      "price": 260,
+      "description": "Özel marine edilmiş çıtır tavuk fileto, taze iceberg marul, kornişon turşu ve imza CrispyPo sos ile.",
+      "image": "https://images.unsplash.com/photo-1615557960916-5f4791effe9d?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer",
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "cp_b2",
+      "category": "crispy_burger",
+      "name": "CrispyPo Cheddar Burger",
+      "price": 290,
+      "description": "Çift kat eritilmiş cheddar peyniri, çıtır tavuk göğsü, karamelize soğan ve özel burger sos.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "cp_b3",
+      "category": "crispy_burger",
+      "name": "Spicy Mexican Chicken Burger",
+      "price": 295,
+      "description": "Acılı çıtır tavuk, jalapeno biberi, cheddar peyniri ve acı chipotle sos.",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "acili"
+      ]
+    },
+    {
+      "id": "cp_b4",
+      "category": "crispy_burger",
+      "name": "Double CrispyPo Burger",
+      "price": 360,
+      "description": "İki kat çıtır tavuk fileto, çift cheddar, taze yeşillik ve bol soslu dev lezzet.",
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "cp_m1",
+      "category": "crispy_menu",
+      "name": "CrispyPo Klasik Menü",
+      "price": 340,
+      "description": "CrispyPo Classic Chicken Burger + Çıtır Patates Kızartması + Kutu İçecek (330ml).",
+      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "cp_m2",
+      "category": "crispy_menu",
+      "name": "Double CrispyPo Menü",
+      "price": 430,
+      "description": "Double CrispyPo Burger + Büyük Boy Patates + Soğan Halkası (4 Adet) + Kutu İçecek.",
+      "image": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "sefin-secimi",
+        "populer"
+      ]
+    },
+    {
+      "id": "cp_c1",
+      "category": "crispy_chicken",
+      "name": "6'lı Crispy Chicken Tenders",
+      "price": 240,
+      "description": "Özel baharatlı çıtır tavuk şeritleri, patates kızartması ve 2 adet dip sos ile.",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "populer"
+      ]
+    },
+    {
+      "id": "cp_c2",
+      "category": "crispy_chicken",
+      "name": "Çıtır Tavuk Kovası (12 Parça)",
+      "price": 480,
+      "description": "6 adet tenders, 6 adet çıtır kanat, büyük boy patates ve 3 çeşit sos ile paylaşmalık kova.",
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+      "featured": true,
+      "active": true,
+      "tags": [
+        "sefin-secimi"
+      ]
+    },
+    {
+      "id": "cp_d1",
+      "category": "crispy_drinks",
+      "name": "Kutu İçecek Çeşitleri (330ml)",
+      "price": 65,
+      "description": "Coca-Cola, Fanta, Sprite, Ice Tea (Şeftali / Limon).",
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
+    },
+    {
+      "id": "cp_d2",
+      "category": "crispy_drinks",
+      "name": "Özel Dip Sos (Ranch / Barbekü / Ballı Hardal)",
+      "price": 25,
+      "description": "CrispyPo'ya özel günlük hazırlanan taze dip soslar.",
+      "image": "https://images.unsplash.com/photo-1585325701165-351af916e581?auto=format&fit=crop&w=600&q=80",
+      "featured": false,
+      "active": true,
+      "tags": [
+        "vejetaryen"
+      ]
     }
-  ]
+  ],
+  "gateway": {
+    "enabled": true,
+    "headline": "Hoş Geldiniz",
+    "subheadline": "Sipariş vermek veya menüyü incelemek için aşağıdan bir seçenek seçin",
+    "buttons": [
+      {
+        "id": "whatsapp",
+        "type": "whatsapp",
+        "title": "WhatsApp Hızlı Sipariş Ver",
+        "subtitle": "Direkt hattımızdan hızlıca siparişinizi iletin veya bilgi alın",
+        "badge": "HIZLI İLETİŞİM",
+        "icon": "💬",
+        "phone": "0541 553 77 58",
+        "message": "Merhaba, hızlı sipariş vermek istiyorum.",
+        "enabled": true
+      },
+      {
+        "id": "crispypo",
+        "type": "menu",
+        "menuGroup": "crispypo",
+        "title": "CrispyPo Chicken Burger",
+        "subtitle": "Çıtır tavuk burgerler, özel soslar, menüler ve atıştırmalıklar",
+        "badge": "CHICKEN BURGER",
+        "icon": "🍔",
+        "enabled": true
+      },
+      {
+        "id": "bayramoglu",
+        "type": "menu",
+        "menuGroup": "bayramoglu",
+        "title": "Bayramoğlu Gözleme ve Makarna",
+        "subtitle": "El açması gözlemeler, taze makarnalar, tost ve wrap çeşitleri",
+        "badge": "GÖZLEME & MAKARNA",
+        "icon": "🥙",
+        "enabled": true
+      }
+    ]
+  }
 }

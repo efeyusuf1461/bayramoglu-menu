@@ -1022,6 +1022,220 @@
       font-size: 40px;
       margin-bottom: 10px;
     }
+
+    /* ── 3-OPTION GATEWAY SCREEN ── */
+    .gateway-view {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 16px 60px;
+      animation: fadeSlideUp .35s ease;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .gateway-hero {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+    .gateway-logo-ring {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-gold);
+      padding: 3px;
+      margin: 0 auto 14px;
+      background: var(--primary-dark);
+      box-shadow: 0 8px 28px rgba(10,31,18,0.2);
+    }
+    .gateway-logo-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .gateway-title {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+    .gateway-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    .gateway-cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .gateway-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 20px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      text-align: left;
+      transition: all .25s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .gateway-card:hover, .gateway-card:active {
+      transform: translateY(-3px) scale(1.01);
+      box-shadow: var(--shadow-lg);
+    }
+    .gateway-card-whatsapp {
+      background: linear-gradient(135deg, #103a24 0%, #195e39 100%);
+      border-color: #25d366;
+      color: #ffffff;
+    }
+    .gateway-card-whatsapp .gw-title { color: #ffffff; }
+    .gateway-card-whatsapp .gw-sub { color: rgba(255,255,255,0.85); }
+    .gateway-card-whatsapp .gw-badge {
+      background: #25d366;
+      color: #072413;
+    }
+    .gateway-card-crispypo {
+      background: linear-gradient(135deg, #fffdf9 0%, #fff4e0 100%);
+      border-color: #e67e22;
+    }
+    .gateway-card-crispypo .gw-badge {
+      background: #e67e22;
+      color: #ffffff;
+    }
+    .gateway-card-bayramoglu {
+      background: linear-gradient(135deg, #ffffff 0%, #f1f7f2 100%);
+      border-color: var(--accent-gold);
+    }
+    .gateway-card-bayramoglu .gw-badge {
+      background: var(--primary-dark);
+      color: var(--accent-gold);
+    }
+    .gw-icon-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      flex-shrink: 0;
+      background: rgba(255,255,255,0.16);
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
+    }
+    .gateway-card-crispypo .gw-icon-box { background: rgba(230,126,34,0.14); }
+    .gateway-card-bayramoglu .gw-icon-box { background: rgba(20,51,29,0.08); }
+    .gw-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .gw-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+    .gw-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .gw-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .gw-arrow {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      flex-shrink: 0;
+      background: rgba(0,0,0,0.06);
+      color: var(--primary-dark);
+    }
+    .gateway-card-whatsapp .gw-arrow {
+      background: rgba(255,255,255,0.2);
+      color: #ffffff;
+    }
+
+    /* ── BRAND SWITCHER BAR INSIDE MENU VIEW ── */
+    .brand-switcher-bar {
+      background: #0a1f12;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(212,175,55,0.3);
+    }
+    .brand-switcher-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .brand-switcher-inner::-webkit-scrollbar { display: none; }
+    .btn-back-gateway {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-back-gateway:hover {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+    }
+    .brand-pills-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .brand-pill-tab {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.8);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all .2s;
+    }
+    .brand-pill-tab.active {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      border-color: var(--accent-gold);
+    }
+
   </style>
 </head>
 <body>
@@ -1053,6 +1267,43 @@
       </div>
     </div>
   </header>
+
+  <!-- ── 3-OPTION GATEWAY VIEW ── -->
+  <section id="gatewayView" class="gateway-view">
+    <div class="gateway-hero">
+      <div class="gateway-logo-ring">
+        <img src="images/logo.png" alt="Logo" onerror="this.src='images/logo_candidate.png'">
+      </div>
+      <div class="hero-badge-row" style="margin-bottom:10px">
+        <div class="status-badge" style="background:rgba(39,174,96,0.12);color:#1e8449;border-color:rgba(39,174,96,0.35)">
+          <div class="status-badge-dot"></div>
+          <span>Açık • Servis Aktif</span>
+        </div>
+        <div class="rating-badge" id="gatewayRatingBadge" style="background:rgba(212,175,55,0.15);color:#8a6d12">
+          <span>⭐ 4.9 (1.200+ Yorum)</span>
+        </div>
+      </div>
+      <h1 class="gateway-title" id="gatewayHeadline">Hoş Geldiniz</h1>
+      <p class="gateway-sub" id="gatewaySubheadline">Sipariş vermek veya menüyü incelemek için aşağıdan bir seçenek seçin</p>
+    </div>
+
+    <div class="gateway-cards-stack" id="gatewayCardsStack">
+      <!-- 3 Gateway buttons injected by JS -->
+    </div>
+  </section>
+
+  <!-- ── MENU VIEW (Shown after selecting CrispyPo or Bayramoğlu) ── -->
+  <div id="menuView" style="display:none;">
+    <div class="brand-switcher-bar">
+      <div class="brand-switcher-inner">
+        <button class="btn-back-gateway" onclick="showGateway()">
+          <span>←</span> <span>Ana Seçenekler</span>
+        </button>
+        <div class="brand-pills-group" id="brandSwitcherPills">
+          <!-- Brand switch pills injected by JS -->
+        </div>
+      </div>
+    </div>
 
   <!-- ── HERO BANNER ── -->
   <section class="hero-banner">
@@ -1122,6 +1373,8 @@
   <main class="menu-main-wrap" id="menuContainer">
     <!-- Categories & Products injected by JavaScript -->
   </main>
+
+  </div><!-- /#menuView -->
 
   <!-- ── FLOATING ORDER TRAY (SEPET) ── -->
   <div class="floating-tray-bar" id="floatingTray" onclick="openOrderTrayModal()">
@@ -1316,7 +1569,8 @@
   <!-- ── JAVASCRIPT APPLICATION ── -->
   <script>
     // State
-    let MENU_DATA = { restaurant: {}, categories: [], products: [] };
+    let MENU_DATA = { restaurant: {}, gateway: {}, categories: [], products: [] };
+    let ACTIVE_MENU_GROUP = null; // 'crispypo' or 'bayramoglu' or null (gateway)
     let CURRENT_TABLE = '1';
     let CART = {}; // { [productId]: { product, qty, note } }
     let FAVORITES = new Set(JSON.parse(localStorage.getItem('bayramoglu_favs') || '[]'));
@@ -1367,9 +1621,14 @@
       // 2. Load Menu Data
       await loadMenuData();
 
-      // 3. Render categories, filters, products
-      renderCategories();
-      renderProducts();
+      // 3. Render gateway & check optional ?menu= deep link
+      renderGateway();
+      const menuParam = params.get('menu');
+      if (menuParam && (menuParam === 'crispypo' || menuParam === 'bayramoglu')) {
+        openMenuGroup(menuParam);
+      } else {
+        showGateway();
+      }
       updateTrayUI();
       updateFavBadge();
     });
@@ -1389,7 +1648,11 @@
     function applyRestaurantInfo() {
       const r = MENU_DATA.restaurant || {};
       if (r.slogan) document.getElementById('heroSlogan').textContent = r.slogan;
-      if (r.google_rating) document.getElementById('heroRatingBadge').innerHTML = `<span>⭐ ${r.google_rating}</span>`;
+      if (r.google_rating) {
+        document.getElementById('heroRatingBadge').innerHTML = `<span>⭐ ${r.google_rating}</span>`;
+        const gwR = document.getElementById('gatewayRatingBadge');
+        if (gwR) gwR.innerHTML = `<span>⭐ ${r.google_rating}</span>`;
+      }
       if (r.wifi_ssid) document.getElementById('wifiSsidDisplay').textContent = r.wifi_ssid;
       if (r.wifi_password) document.getElementById('wifiPassDisplay').textContent = r.wifi_password;
       renderTableGrid(r.table_count || 10);
@@ -1431,13 +1694,163 @@
       }
     }
 
+    // ── 3-OPTION GATEWAY ENGINE ──
+    function renderGateway() {
+      const gw = MENU_DATA.gateway || {};
+      const headlineEl = document.getElementById('gatewayHeadline');
+      const subEl = document.getElementById('gatewaySubheadline');
+      if (headlineEl && gw.headline) headlineEl.textContent = gw.headline;
+      if (subEl && gw.subheadline) subEl.textContent = gw.subheadline;
+
+      const stack = document.getElementById('gatewayCardsStack');
+      if (!stack) return;
+      stack.innerHTML = '';
+
+      const defaultButtons = [
+        {
+          id: 'whatsapp',
+          type: 'whatsapp',
+          title: 'WhatsApp Hızlı Sipariş Ver',
+          subtitle: 'Direkt hattımızdan hızlıca siparişinizi iletin veya bilgi alın',
+          badge: 'HIZLI İLETİŞİM',
+          icon: '💬',
+          phone: (MENU_DATA.restaurant && MENU_DATA.restaurant.phone1) || '0541 553 77 58',
+          message: 'Merhaba, hızlı sipariş vermek istiyorum.',
+          enabled: true
+        },
+        {
+          id: 'crispypo',
+          type: 'menu',
+          menuGroup: 'crispypo',
+          title: 'CrispyPo Chicken Burger',
+          subtitle: 'Çıtır tavuk burgerler, özel soslar, menüler ve atıştırmalıklar',
+          badge: 'CHICKEN BURGER',
+          icon: '🍔',
+          enabled: true
+        },
+        {
+          id: 'bayramoglu',
+          type: 'menu',
+          menuGroup: 'bayramoglu',
+          title: 'Bayramoğlu Gözleme ve Makarna',
+          subtitle: 'El açması gözlemeler, taze makarnalar, tost ve wrap çeşitleri',
+          badge: 'GÖZLEME & MAKARNA',
+          icon: '🥙',
+          enabled: true
+        }
+      ];
+
+      const buttons = (gw.buttons && gw.buttons.length) ? gw.buttons : defaultButtons;
+      buttons.filter(b => b.enabled !== false).forEach((btn, idx) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        let variantClass = 'gateway-card-bayramoglu';
+        if (btn.type === 'whatsapp') variantClass = 'gateway-card-whatsapp';
+        else if (btn.menuGroup === 'crispypo') variantClass = 'gateway-card-crispypo';
+
+        card.className = `gateway-card ${variantClass}`;
+
+        let countText = '';
+        if (btn.type === 'menu' && btn.menuGroup) {
+          const catIds = new Set((MENU_DATA.categories || [])
+            .filter(c => (c.menuGroup || 'bayramoglu') === btn.menuGroup)
+            .map(c => typeof c === 'string' ? c : c.id));
+          const pCount = (MENU_DATA.products || []).filter(p => p.active !== false && catIds.has(p.category)).length;
+          countText = ` • ${pCount} çeşit`;
+        }
+
+        card.innerHTML = `
+          <div class="gw-icon-box">${btn.icon || '🍽️'}</div>
+          <div class="gw-content">
+            <span class="gw-badge">${btn.badge || (idx + 1) + '. SEÇENEK'}${countText}</span>
+            <div class="gw-title">${btn.title}</div>
+            <div class="gw-sub">${btn.subtitle || ''}</div>
+          </div>
+          <div class="gw-arrow">${btn.type === 'whatsapp' ? '↗' : '→'}</div>
+        `;
+
+        card.onclick = () => {
+          playChime('pop');
+          if (btn.type === 'whatsapp') {
+            openWhatsappQuickOrder(btn);
+          } else {
+            openMenuGroup(btn.menuGroup || 'bayramoglu', btn.title, btn.subtitle);
+          }
+        };
+        stack.appendChild(card);
+      });
+    }
+
+    function openWhatsappQuickOrder(btn) {
+      const r = MENU_DATA.restaurant || {};
+      const rawPhone = (btn && btn.phone) || r.phone1 || '0541 553 77 58';
+      const phone = rawPhone.replace(/[^0-9]/g, '');
+      const targetPhone = phone.startsWith('90') ? phone : ('90' + phone.replace(/^0/, ''));
+      const baseMsg = (btn && btn.message) || 'Merhaba, hızlı sipariş vermek istiyorum.';
+      const fullMsg = `🛎️ *Masa ${CURRENT_TABLE}*
+${baseMsg}`;
+      window.open(`https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodeURIComponent(fullMsg)}`, '_blank');
+      showToast('💬 WhatsApp hızlı sipariş hattı açılıyor...');
+    }
+
+    function showGateway() {
+      ACTIVE_MENU_GROUP = null;
+      document.getElementById('gatewayView').style.display = 'block';
+      document.getElementById('menuView').style.display = 'none';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openMenuGroup(groupId, customTitle, customSub) {
+      ACTIVE_MENU_GROUP = groupId;
+      document.getElementById('gatewayView').style.display = 'none';
+      document.getElementById('menuView').style.display = 'block';
+
+      // Reset search & tag filters cleanly on switch
+      SEARCH_QUERY = '';
+      const searchInp = document.getElementById('menuSearchInput');
+      if (searchInp) searchInp.value = '';
+      const clearBtn = document.getElementById('searchClearBtn');
+      if (clearBtn) clearBtn.style.display = 'none';
+      ACTIVE_FILTER_TAG = 'all';
+      document.querySelectorAll('.chip-btn').forEach(b => b.classList.toggle('active', b.dataset.tag === 'all'));
+
+      // Update Hero Title/Subtitle for selected brand
+      const gwButtons = (MENU_DATA.gateway && MENU_DATA.gateway.buttons) || [];
+      const matchedBtn = gwButtons.find(b => b.menuGroup === groupId);
+      const heroTitleEl = document.querySelector('#menuView .hero-title');
+      const heroSubEl = document.getElementById('heroSlogan');
+      if (heroTitleEl) {
+        heroTitleEl.textContent = customTitle || (matchedBtn && matchedBtn.title) || (groupId === 'crispypo' ? 'CrispyPo Chicken Burger' : 'Bayramoğlu Gözleme & Makarna');
+      }
+      if (heroSubEl) {
+        heroSubEl.textContent = customSub || (matchedBtn && matchedBtn.subtitle) || (MENU_DATA.restaurant && MENU_DATA.restaurant.slogan) || '';
+      }
+
+      // Render brand switcher pills
+      const pillsBox = document.getElementById('brandSwitcherPills');
+      if (pillsBox) {
+        pillsBox.innerHTML = '';
+        gwButtons.filter(b => b.type === 'menu' && b.enabled !== false).forEach(b => {
+          const pill = document.createElement('button');
+          pill.className = `brand-pill-tab ${b.menuGroup === groupId ? 'active' : ''}`;
+          pill.innerHTML = `${b.icon || ''} ${b.title}`;
+          pill.onclick = () => openMenuGroup(b.menuGroup, b.title, b.subtitle);
+          pillsBox.appendChild(pill);
+        });
+      }
+
+      renderCategories();
+      renderProducts();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     // ── RENDER CATEGORIES ──
     function renderCategories() {
       const bar = document.getElementById('categoryScrollPills');
       if (!bar) return;
       bar.innerHTML = '';
 
-      const cats = MENU_DATA.categories || [];
+      const cats = (MENU_DATA.categories || []).filter(c => !ACTIVE_MENU_GROUP || ((c.menuGroup || 'bayramoglu') === ACTIVE_MENU_GROUP));
       cats.forEach((c, idx) => {
         const catId = typeof c === 'string' ? c : c.id;
         const catName = typeof c === 'string' ? c : c.name;
@@ -1465,7 +1878,10 @@
       main.innerHTML = '';
 
       const q = SEARCH_QUERY.toLowerCase().trim();
-      let allProducts = (MENU_DATA.products || []).filter(p => p.active !== false);
+      const allowedCatIds = new Set((MENU_DATA.categories || [])
+        .filter(c => !ACTIVE_MENU_GROUP || ((c.menuGroup || 'bayramoglu') === ACTIVE_MENU_GROUP))
+        .map(c => typeof c === 'string' ? c : c.id));
+      let allProducts = (MENU_DATA.products || []).filter(p => p.active !== false && allowedCatIds.has(p.category));
 
       // Filter by Search
       if (q) {
@@ -1508,7 +1924,7 @@
       }
 
       // Group by Category if not searching or sorting, else show unified grid
-      const cats = MENU_DATA.categories || [];
+      const cats = (MENU_DATA.categories || []).filter(c => !ACTIVE_MENU_GROUP || ((c.menuGroup || 'bayramoglu') === ACTIVE_MENU_GROUP));
       const showGrouped = (ACTIVE_SORT === 'default' && !q && ACTIVE_FILTER_TAG === 'all');
 
       if (showGrouped) {
