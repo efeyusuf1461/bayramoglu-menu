@@ -1138,7 +1138,7 @@
         </button>
       </div>
       <div class="sheet-body">
-        <div class="detail-img-box"><img id="detailImg" src="" alt="Ürün" onerror="this.onerror=null;this.src=FALLBACK_PLATE_SVG"></div>
+        <div class="detail-img-box"><img id="detailImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ürün" onerror="this.onerror=null;if(window.FALLBACK_PLATE_SVG)this.src=window.FALLBACK_PLATE_SVG"></div>
         <div class="card-tag-line" id="detailTags" style="margin-bottom:8px"></div>
         <p class="detail-desc" id="detailDesc"></p>
         <label style="font-size:12px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:6px">Özel Notunuz (Opsiyonel)</label>
@@ -1258,7 +1258,7 @@
     let ACTIVE_DETAIL_PRODUCT = null;
     let ACTIVE_DETAIL_QTY = 1;
 
-    const FALLBACK_PLATE_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
+    const FALLBACK_PLATE_SVG = window.FALLBACK_PLATE_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><rect width="200" height="200" fill="#F3EFE9"/><circle cx="100" cy="100" r="46" fill="none" stroke="#D9D1C5" stroke-width="3"/><circle cx="100" cy="100" r="32" fill="none" stroke="#D9D1C5" stroke-width="1.5"/></svg>`
     );
 
