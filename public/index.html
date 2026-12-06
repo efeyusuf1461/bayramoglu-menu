@@ -3,328 +3,1189 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Bayramoğlu & CrispyPo — Dijital Menü</title>
-  <meta name="description" content="Bayramoğlu Gözleme ve Makarna & CrispyPo Chicken Burger dijital menüsü.">
-  <meta name="theme-color" content="#13261B">
+  <title>Bayramoğlu Gözleme ve Makarna — Dijital Menü</title>
+  <meta name="description" content="Bayramoğlu Gözleme ve Makarna lüks dijital QR menüsü. El açması gözlemeler, enfes makarnalar, tostlar ve atıştırmalıklar.">
+  <meta name="theme-color" content="#0a1f12">
 
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --bg:            #FAF8F5;
-      --surface:       #FFFFFF;
-      --surface-muted: #F3EFE9;
-      --forest-dark:   #0F2117;
-      --forest:        #163322;
-      --forest-soft:   #EBF2ED;
-      --gold:          #A6842E;
-      --gold-bright:   #C9A23F;
-      --gold-soft:     #FBF6E9;
-      --terracotta:    #C25E24;
-      --terra-soft:    #FDF3EC;
-      --whatsapp:      #128C4A;
-      --text:          #171D19;
-      --text-secondary:#4E5851;
-      --text-muted:    #7D8680;
-      --border:        #EAE5DC;
-      --border-strong: #D9D1C5;
-      --radius-sm:     8px;
-      --radius-md:     12px;
-      --radius-lg:     16px;
-      --radius-xl:     20px;
-      --shadow-xs:     0 1px 2px rgba(23, 29, 25, 0.04);
-      --shadow-sm:     0 2px 10px rgba(23, 29, 25, 0.06);
-      --shadow-md:     0 10px 28px rgba(15, 33, 23, 0.10);
-      --font-serif:    'Playfair Display', Georgia, serif;
-      --font-sans:     'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --primary-dark: #0a1f12;
+      --primary: #14331d;
+      --primary-light: #1e4529;
+      --accent-gold: #d4af37;
+      --accent-gold-light: #f7ecce;
+      --accent-gold-hover: #b8972e;
+      --accent-gold-glow: rgba(212, 175, 55, 0.25);
+      --bg: #f8faf8;
+      --card-bg: #ffffff;
+      --text: #141c16;
+      --text-muted: #617066;
+      --text-soft: #8a968f;
+      --border: #e3ebe5;
+      --border-gold: rgba(212, 175, 55, 0.35);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+      --shadow-sm: 0 2px 8px rgba(10, 31, 18, 0.04);
+      --shadow-md: 0 8px 24px rgba(10, 31, 18, 0.08);
+      --shadow-lg: 0 16px 40px rgba(10, 31, 18, 0.14);
+      --shadow-gold: 0 8px 24px rgba(212, 175, 55, 0.22);
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
       font-family: var(--font-sans);
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
       min-height: 100vh;
-      padding-bottom: 104px;
+      padding-bottom: 120px;
       overflow-x: hidden;
-      line-height: 1.45;
-      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
     }
-    .num { font-variant-numeric: tabular-nums; }
 
-    .ico {
-      width: 17px;
-      height: 17px;
-      stroke: currentColor;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      fill: none;
-      flex-shrink: 0;
-    }
-    .ico-sm { width: 15px; height: 15px; }
-
-    /* ── TOP HEADER ── */
+    /* ── TOP HEADER & LUXURY BAR ── */
     .top-header {
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff;
       position: sticky;
       top: 0;
       z-index: 1000;
+      border-bottom: 2px solid var(--accent-gold);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
     }
     .top-header-inner {
-      max-width: 1120px;
+      max-width: 1200px;
       margin: 0 auto;
       padding: 10px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
     .brand-wrap {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       text-decoration: none;
       color: inherit;
-      cursor: pointer;
     }
     .brand-logo {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-full);
+      border: 2px solid var(--accent-gold);
       object-fit: cover;
-      background: var(--forest-dark);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      background: var(--primary-dark);
     }
-    .brand-titles { display: flex; flex-direction: column; }
+    .brand-titles {
+      display: flex;
+      flex-direction: column;
+    }
     .brand-name {
       font-family: var(--font-serif);
       font-size: 17px;
-      font-weight: 700;
-      color: var(--forest-dark);
-      line-height: 1.15;
-      letter-spacing: -0.01em;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
     .brand-tagline {
       font-size: 11px;
-      color: var(--text-muted);
+      color: var(--accent-gold);
       font-weight: 500;
+      letter-spacing: 0.3px;
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
     }
     .header-btn {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-      border-radius: 999px;
-      height: 34px;
-      padding: 0 11px;
-      font-size: 12.5px;
-      font-weight: 600;
-      font-family: inherit;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      border-radius: var(--radius-full);
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       cursor: pointer;
-      transition: all .15s ease;
+      transition: all .2s ease;
       white-space: nowrap;
     }
-    .header-btn:hover { background: var(--surface-muted); }
-    .header-icon-btn {
-      width: 34px;
-      padding: 0;
-      justify-content: center;
+    .header-btn:hover, .header-btn:active {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      border-color: var(--accent-gold);
+      transform: translateY(-1px);
     }
     .table-badge-btn {
-      background: var(--forest);
-      border-color: var(--forest);
-      color: #FFFFFF;
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      border: 1px solid #fff;
+      font-weight: 800;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
     }
-    .table-badge-btn:hover { background: var(--forest-dark); }
 
-    /* ── 3-OPTION GATEWAY SCREEN ── */
-    .gateway-view {
-      max-width: 560px;
-      margin: 0 auto;
-      padding: 28px 16px 48px;
-      animation: fadeSlideUp .3s ease;
-    }
-    @keyframes fadeSlideUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    .gateway-hero {
+    /* ── HERO BANNER ── */
+    .hero-banner {
+      background: radial-gradient(circle at 50% 30%, var(--primary-light) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      padding: 24px 16px 20px;
       text-align: center;
-      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
     }
-    .gateway-logo-frame {
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      border: 1px solid var(--border-strong);
-      padding: 3px;
-      margin: 0 auto 14px;
-      background: var(--surface);
-      box-shadow: var(--shadow-sm);
+    .hero-banner::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 12px;
+      background: linear-gradient(to top, var(--bg), transparent);
     }
-    .gateway-logo-frame img {
-      width: 100%;
-      height: 100%;
-      border-radius: 14px;
-      object-fit: cover;
+    .hero-content {
+      max-width: 680px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
     }
-    .gateway-meta-row {
+    .hero-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .status-badge {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
+      gap: 6px;
+      background: rgba(39, 174, 96, 0.2);
+      border: 1px solid rgba(39, 174, 96, 0.5);
+      color: #4ade80;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
     }
-    .live-dot {
+    .status-badge-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: #16a34a;
+      background: #4ade80;
+      box-shadow: 0 0 8px #4ade80;
+      animation: pulseDot 1.8s infinite;
     }
-    .gateway-title {
-      font-family: var(--font-serif);
-      font-size: 28px;
+    @keyframes pulseDot {
+      0% { opacity: 0.5; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.2); }
+      100% { opacity: 0.5; transform: scale(0.9); }
+    }
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid var(--border-gold);
+      color: #ffdf7a;
+      font-size: 11.5px;
       font-weight: 700;
-      color: var(--forest-dark);
-      letter-spacing: -0.02em;
-      margin-bottom: 6px;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
     }
-    .gateway-sub {
-      font-size: 14px;
-      color: var(--text-secondary);
-      max-width: 400px;
-      margin: 0 auto;
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+      color: #ffffff;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    .hero-sub {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 16px;
+      font-weight: 400;
     }
 
-    .gateway-cards-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    /* ── SEARCH & FILTER BAR ── */
+    .search-filter-wrap {
+      max-width: 900px;
+      margin: -10px auto 16px;
+      padding: 0 16px;
+      position: relative;
+      z-index: 30;
     }
-    .gw-card {
-      width: 100%;
+    .search-box-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 8px 12px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
       display: flex;
       align-items: center;
-      gap: 14px;
-      padding: 14px;
-      border-radius: var(--radius-xl);
-      background: var(--surface);
+      gap: 10px;
+      transition: all .2s;
+    }
+    .search-box-card:focus-within {
+      border-color: var(--accent-gold);
+      box-shadow: var(--shadow-gold);
+    }
+    .search-icon {
+      font-size: 18px;
+      color: var(--text-soft);
+    }
+    .search-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 14.5px;
+      font-family: inherit;
+      color: var(--text);
+      background: transparent;
+    }
+    .search-clear-btn {
+      background: none;
+      border: none;
+      color: var(--text-soft);
+      cursor: pointer;
+      font-size: 16px;
+      padding: 4px;
+      display: none;
+    }
+    .sort-select-wrap {
+      border-left: 1px solid var(--border);
+      padding-left: 10px;
+    }
+    .sort-select {
+      border: none;
+      background: transparent;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      outline: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Filter Chips */
+    .filter-chips-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 12px 2px 4px;
+      scrollbar-width: none;
+    }
+    .filter-chips-row::-webkit-scrollbar { display: none; }
+    .chip-btn {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      border-radius: var(--radius-full);
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all .2s;
+      box-shadow: var(--shadow-sm);
+    }
+    .chip-btn:hover {
+      background: #f4f6f4;
+      color: var(--primary);
+    }
+    .chip-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(20, 51, 29, 0.25);
+    }
+    .chip-badge {
+      background: rgba(212, 175, 55, 0.2);
+      color: var(--accent-gold);
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+    .chip-btn.active .chip-badge {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+    }
+
+    /* ── STICKY CATEGORY NAV ── */
+    .category-sticky-bar {
+      position: sticky;
+      top: 66px;
+      z-index: 900;
+      background: rgba(248, 250, 248, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+    }
+    .category-scroll {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+    .category-scroll::-webkit-scrollbar { display: none; }
+    .cat-nav-pill {
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      box-shadow: var(--shadow-sm);
+      transition: all .2s ease;
+    }
+    .cat-nav-pill:hover {
+      border-color: var(--accent-gold);
+      color: var(--primary);
+    }
+    .cat-nav-pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 14px rgba(20, 51, 29, 0.3);
+    }
+    .cat-count {
+      font-size: 11px;
+      opacity: 0.75;
+      font-weight: 600;
+    }
+
+    /* ── MAIN MENU CONTAINER ── */
+    .menu-main-wrap {
+      max-width: 1200px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+    }
+
+    .category-section {
+      margin-bottom: 36px;
+      scroll-margin-top: 140px;
+    }
+    .category-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+    .category-title {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .category-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    @media (max-width: 640px) {
+      .products-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+    }
+
+    /* ── LUXURY PRODUCT CARD ── */
+    .product-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-lg);
       border: 1px solid var(--border);
       box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: all .28s cubic-bezier(0.16, 1, 0.3, 1);
       cursor: pointer;
-      text-align: left;
-      font-family: inherit;
-      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
     }
-    .gw-card:hover, .gw-card:active {
-      transform: translateY(-2px);
+    .product-card:hover {
+      transform: translateY(-4px);
       box-shadow: var(--shadow-md);
-      border-color: var(--border-strong);
+      border-color: var(--border-gold);
     }
-    .gw-card-whatsapp {
-      background: var(--forest);
-      border-color: var(--forest);
-      color: #FFFFFF;
-      padding: 16px;
+
+    .card-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 180px;
+      background: #eef3ee;
+      overflow: hidden;
     }
-    .gw-card-whatsapp:hover {
-      background: var(--forest-dark);
-      border-color: var(--forest-dark);
-    }
-    .gw-media-thumb {
-      width: 72px;
-      height: 72px;
-      border-radius: 14px;
+    .card-img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
-      flex-shrink: 0;
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
+      transition: transform .4s ease;
     }
-    .gw-wa-icon-box {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.14);
-      color: #4ade80;
+    .product-card:hover .card-img {
+      transform: scale(1.05);
+    }
+
+    /* Floating Badges */
+    .card-badges {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      z-index: 2;
+    }
+    .food-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      color: #fff;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .food-badge.badge-populer {
+      background: linear-gradient(135deg, #e67e22, #d35400);
+    }
+    .food-badge.badge-chef {
+      background: linear-gradient(135deg, #d4af37, #9b7a1e);
+      color: #1a1a1a;
+    }
+    .food-badge.badge-veggie {
+      background: linear-gradient(135deg, #27ae60, #1e8449);
+    }
+    .food-badge.badge-spicy {
+      background: linear-gradient(135deg, #e74c3c, #c0392b);
+    }
+
+    .fav-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(0,0,0,0.06);
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
+      cursor: pointer;
+      font-size: 16px;
+      color: #ccc;
+      z-index: 3;
+      transition: all .2s;
     }
-    .gw-body { flex: 1; min-width: 0; }
-    .gw-kicker {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 3px;
+    .fav-btn.active {
+      color: #e74c3c;
+      background: #fff;
+      transform: scale(1.1);
+      box-shadow: 0 2px 10px rgba(231,76,60,0.3);
     }
-    .gw-card-crispy .gw-kicker { color: var(--terracotta); }
-    .gw-card-whatsapp .gw-kicker { color: #86efac; }
-    .gw-title {
+
+    .card-body {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .card-top {
+      margin-bottom: 12px;
+    }
+    .product-name {
       font-family: var(--font-serif);
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--forest-dark);
-      line-height: 1.2;
-      margin-bottom: 3px;
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 5px;
+      line-height: 1.3;
     }
-    .gw-card-whatsapp .gw-title { color: #FFFFFF; font-family: var(--font-sans); font-size: 17px; }
-    .gw-sub {
+    .product-desc {
       font-size: 12.5px;
-      color: var(--text-secondary);
-      line-height: 1.35;
+      color: var(--text-muted);
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
+      line-height: 1.45;
     }
-    .gw-card-whatsapp .gw-sub { color: rgba(255,255,255,0.82); }
-    .gw-arrow {
-      width: 34px;
-      height: 34px;
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid #f0f4f1;
+    }
+    .product-price-box {
+      display: flex;
+      flex-direction: column;
+    }
+    .product-price {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--primary);
+    }
+    .product-price-cur {
+      font-size: 15px;
+      color: var(--accent-gold);
+      margin-left: 2px;
+    }
+
+    /* Stepper on Card */
+    .card-stepper-wrap {
+      display: flex;
+      align-items: center;
+    }
+    .btn-add-initial {
+      background: var(--primary);
+      color: #fff;
+      border: 1px solid var(--primary);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all .2s;
+      box-shadow: 0 2px 8px rgba(20,51,29,0.2);
+    }
+    .btn-add-initial:hover, .btn-add-initial:active {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: var(--primary-dark);
+      transform: scale(1.03);
+    }
+    .stepper-active-box {
+      background: var(--primary-dark);
+      border-radius: var(--radius-full);
+      padding: 3px 5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--accent-gold);
+      box-shadow: var(--shadow-sm);
+    }
+    .stepper-btn {
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
-      background: var(--surface-muted);
-      color: var(--text);
+      border: none;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
+      transition: all .15s;
     }
-    .gw-card-whatsapp .gw-arrow {
-      background: rgba(255,255,255,0.16);
-      color: #FFFFFF;
+    .stepper-btn:hover {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+    }
+    .stepper-val {
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      min-width: 18px;
+      text-align: center;
     }
 
-    /* ── MENU VIEW TOP CONTEXT & BRAND SWITCHER ── */
-    .brand-switcher-bar {
-      background: var(--surface);
+    /* ── FLOATING ORDER TRAY (SEPET ÇEKMECESİ) ── */
+    .floating-tray-bar {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      width: calc(100% - 32px);
+      max-width: 500px;
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff;
+      border-radius: var(--radius-full);
+      padding: 10px 14px 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 12px 36px rgba(10, 31, 18, 0.45);
+      border: 2px solid var(--accent-gold);
+      z-index: 999;
+      cursor: pointer;
+      transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .floating-tray-bar.visible {
+      transform: translateX(-50%) translateY(0);
+    }
+    .tray-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .tray-badge {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 900;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+    .tray-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+    .tray-label {
+      font-size: 11px;
+      color: var(--accent-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .tray-total {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .tray-action-btn {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      border: none;
+      border-radius: var(--radius-full);
+      padding: 9px 18px;
+      font-size: 13.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(212,175,55,0.35);
+      transition: all .2s;
+    }
+    .tray-action-btn:hover {
+      background: #fff;
+      transform: scale(1.03);
+    }
+
+    /* ── MODALS & BOTTOM SHEETS ── */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 31, 18, 0.7);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all .25s ease;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+    .bottom-sheet-content {
+      background: #fff;
+      width: 100%;
+      max-width: 600px;
+      border-radius: 26px 26px 0 0;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 -10px 40px rgba(0,0,0,0.3);
+      transform: translateY(100%);
+      transition: transform .32s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .modal-backdrop.open .bottom-sheet-content {
+      transform: translateY(0);
+    }
+
+    .sheet-handle-bar {
+      width: 44px;
+      height: 5px;
+      border-radius: 3px;
+      background: #d5ded7;
+      margin: 10px auto 4px;
+    }
+    .sheet-header {
+      padding: 14px 20px 14px;
       border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .sheet-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sheet-close-btn {
+      background: #f0f4f1;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      color: var(--text);
+      cursor: pointer;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sheet-body {
+      padding: 16px 20px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    /* Cart Items in Sheet */
+    .cart-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .cart-item-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .cart-item-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .cart-item-note {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+    .cart-item-price {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 14.5px;
+    }
+
+    .sheet-footer {
+      padding: 16px 20px 24px;
+      background: #fafbfa;
+      border-top: 1px solid var(--border);
+    }
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .bill-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--primary-dark);
+      font-family: var(--font-serif);
+      margin: 10px 0 16px;
+      padding-top: 10px;
+      border-top: 2px solid var(--border);
+    }
+
+    .sheet-actions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .btn-sheet-action {
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all .2s;
+    }
+    .btn-whatsapp-order {
+      background: #25d366;
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+    }
+    .btn-waiter-notify {
+      background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-gold-hover) 100%);
+      color: var(--primary-dark);
+      box-shadow: var(--shadow-gold);
+    }
+
+    /* ── PRODUCT DETAIL MODAL ── */
+    .detail-img-box {
+      width: 100%;
+      height: 220px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 16px;
+      background: #eef3ee;
+    }
+    .detail-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .detail-tags-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .detail-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .detail-note-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      font-size: 13px;
+      font-family: inherit;
+      outline: none;
+      margin-bottom: 20px;
+      background: #fafbfa;
+    }
+    .detail-note-input:focus {
+      border-color: var(--accent-gold);
+      background: #fff;
+    }
+
+    /* Table Quick Select Grid in Modal */
+    .table-select-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .table-select-cell {
+      background: #fff;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 8px;
+      text-align: center;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 16px;
+      transition: all .2s;
+    }
+    .table-select-cell:hover, .table-select-cell.active {
+      border-color: var(--accent-gold);
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(20,51,29,0.25);
+    }
+
+    /* Waiter Call Modal Options */
+    .service-options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .service-btn-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all .2s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .service-btn-card:hover {
+      border-color: var(--accent-gold);
+      background: #fbfdfb;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .service-icon {
+      font-size: 28px;
+    }
+    .service-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    /* Toast Notification */
+    .custom-toast {
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-100px);
+      background: rgba(10, 31, 18, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--accent-gold);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: var(--radius-full);
+      font-size: 13.5px;
+      font-weight: 700;
+      z-index: 9999;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform .3s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+    .custom-toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Empty state */
+    .empty-state {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--text-muted);
+    }
+    .empty-state-icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    /* ── 3-OPTION GATEWAY SCREEN ── */
+    .gateway-view {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 16px 60px;
+      animation: fadeSlideUp .35s ease;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .gateway-hero {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+    .gateway-logo-ring {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-gold);
+      padding: 3px;
+      margin: 0 auto 14px;
+      background: var(--primary-dark);
+      box-shadow: 0 8px 28px rgba(10,31,18,0.2);
+    }
+    .gateway-logo-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .gateway-title {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+    .gateway-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    .gateway-cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .gateway-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 20px;
+      border-radius: 22px;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+      text-align: left;
+      transition: all .25s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow: hidden;
+    }
+    .gateway-card:hover, .gateway-card:active {
+      transform: translateY(-3px) scale(1.01);
+      box-shadow: var(--shadow-lg);
+    }
+    .gateway-card-whatsapp {
+      background: linear-gradient(135deg, #103a24 0%, #195e39 100%);
+      border-color: #25d366;
+      color: #ffffff;
+    }
+    .gateway-card-whatsapp .gw-title { color: #ffffff; }
+    .gateway-card-whatsapp .gw-sub { color: rgba(255,255,255,0.85); }
+    .gateway-card-whatsapp .gw-badge {
+      background: #25d366;
+      color: #072413;
+    }
+    .gateway-card-crispypo {
+      background: linear-gradient(135deg, #fffdf9 0%, #fff4e0 100%);
+      border-color: #e67e22;
+    }
+    .gateway-card-crispypo .gw-badge {
+      background: #e67e22;
+      color: #ffffff;
+    }
+    .gateway-card-bayramoglu {
+      background: linear-gradient(135deg, #ffffff 0%, #f1f7f2 100%);
+      border-color: var(--accent-gold);
+    }
+    .gateway-card-bayramoglu .gw-badge {
+      background: var(--primary-dark);
+      color: var(--accent-gold);
+    }
+    .gw-icon-box {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      flex-shrink: 0;
+      background: rgba(255,255,255,0.16);
+      box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06);
+    }
+    .gateway-card-crispypo .gw-icon-box { background: rgba(230,126,34,0.14); }
+    .gateway-card-bayramoglu .gw-icon-box { background: rgba(20,51,29,0.08); }
+    .gw-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .gw-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+    .gw-title {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .gw-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+    .gw-arrow {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      flex-shrink: 0;
+      background: rgba(0,0,0,0.06);
+      color: var(--primary-dark);
+    }
+    .gateway-card-whatsapp .gw-arrow {
+      background: rgba(255,255,255,0.2);
+      color: #ffffff;
+    }
+
+    /* ── BRAND SWITCHER BAR INSIDE MENU VIEW ── */
+    .brand-switcher-bar {
+      background: #0a1f12;
       padding: 8px 16px;
+      border-bottom: 1px solid rgba(212,175,55,0.3);
     }
     .brand-switcher-inner {
-      max-width: 1120px;
+      max-width: 1200px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -335,641 +1196,46 @@
     }
     .brand-switcher-inner::-webkit-scrollbar { display: none; }
     .btn-back-gateway {
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      color: var(--text);
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
       border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 12.5px;
-      font-weight: 600;
-      font-family: inherit;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
     }
-    .btn-back-gateway:hover { background: #e8e2d8; }
+    .btn-back-gateway:hover {
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+    }
     .brand-pills-group {
       display: flex;
       align-items: center;
       gap: 6px;
     }
     .brand-pill-tab {
-      background: transparent;
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.8);
       border-radius: 999px;
       padding: 6px 12px;
-      font-size: 12.5px;
-      font-weight: 600;
-      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
-      transition: all .15s;
+      transition: all .2s;
     }
     .brand-pill-tab.active {
-      background: var(--forest);
-      color: #FFFFFF;
-      border-color: var(--forest);
+      background: var(--accent-gold);
+      color: var(--primary-dark);
+      border-color: var(--accent-gold);
     }
 
-    /* ── MENU EDITORIAL HEADER ── */
-    .menu-hero {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 20px 16px 14px;
-    }
-    .menu-hero-title {
-      font-family: var(--font-serif);
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--forest-dark);
-      letter-spacing: -0.02em;
-      margin-bottom: 4px;
-    }
-    .menu-hero-sub {
-      font-size: 13.5px;
-      color: var(--text-secondary);
-    }
-
-    /* ── SEARCH & FILTER CONTROLS ── */
-    .search-filter-wrap {
-      max-width: 1120px;
-      margin: 0 auto 8px;
-      padding: 0 16px;
-    }
-    .search-bar {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 0 12px;
-      height: 44px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: var(--shadow-xs);
-    }
-    .search-bar:focus-within {
-      border-color: var(--forest);
-      box-shadow: 0 0 0 3px rgba(22, 51, 34, 0.08);
-    }
-    .search-input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 14px;
-      font-family: inherit;
-      color: var(--text);
-      background: transparent;
-      min-width: 0;
-    }
-    .search-clear-btn {
-      background: none;
-      border: none;
-      color: var(--text-muted);
-      cursor: pointer;
-      display: none;
-      padding: 4px;
-    }
-    .sort-select {
-      border: none;
-      border-left: 1px solid var(--border);
-      padding-left: 10px;
-      background: transparent;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--text-secondary);
-      outline: none;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .filter-chips-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      overflow-x: auto;
-      padding: 12px 0 4px;
-      scrollbar-width: none;
-    }
-    .filter-chips-row::-webkit-scrollbar { display: none; }
-    .chip-btn {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      border-radius: 999px;
-      padding: 6px 13px;
-      font-size: 12.5px;
-      font-weight: 600;
-      font-family: inherit;
-      white-space: nowrap;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all .15s;
-    }
-    .chip-btn:hover { background: var(--surface-muted); color: var(--text); }
-    .chip-btn.active {
-      background: var(--forest);
-      color: #FFFFFF;
-      border-color: var(--forest);
-    }
-    .chip-badge {
-      background: var(--surface-muted);
-      color: var(--text);
-      font-size: 11px;
-      padding: 1px 6px;
-      border-radius: 999px;
-    }
-    .chip-btn.active .chip-badge {
-      background: rgba(255,255,255,0.2);
-      color: #FFFFFF;
-    }
-
-    /* ── STICKY CATEGORY NAV ── */
-    .category-sticky-bar {
-      position: sticky;
-      top: 59px;
-      z-index: 900;
-      background: rgba(250, 248, 245, 0.94);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      padding: 8px 16px;
-    }
-    .category-scroll {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .category-scroll::-webkit-scrollbar { display: none; }
-    .cat-nav-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-      transition: all .15s;
-    }
-    .cat-nav-pill.active {
-      background: var(--forest-dark);
-      color: #FFFFFF;
-      border-color: var(--forest-dark);
-    }
-    .cat-count { font-size: 11.5px; opacity: 0.7; }
-
-    /* ── MENU SECTIONS & APPETIZING HORIZONTAL FOOD CARDS ── */
-    .menu-main-wrap {
-      max-width: 1120px;
-      margin: 18px auto 0;
-      padding: 0 16px;
-    }
-    .category-section {
-      margin-bottom: 32px;
-      scroll-margin-top: 120px;
-    }
-    .category-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      padding-bottom: 8px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-    .category-title {
-      font-family: var(--font-serif);
-      font-size: 21px;
-      font-weight: 700;
-      color: var(--forest-dark);
-    }
-    .category-desc { font-size: 12.5px; color: var(--text-muted); font-weight: 500; }
-
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-    @media (max-width: 720px) {
-      .products-grid {
-        grid-template-columns: 1fr;
-        gap: 10px;
-      }
-    }
-
-    /* Horizontal Food Card (Wolt / Toast Storefront style) */
-    .product-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 14px;
-      display: flex;
-      align-items: stretch;
-      justify-content: space-between;
-      gap: 14px;
-      cursor: pointer;
-      transition: border-color .18s, box-shadow .18s, transform .18s;
-      position: relative;
-    }
-    .product-card:hover {
-      border-color: var(--border-strong);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .card-info-col {
-      flex: 1;
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card-tag-line {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin-bottom: 4px;
-    }
-    .dish-tag {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      padding: 2px 7px;
-      border-radius: 5px;
-    }
-    .dish-tag.chef { background: var(--gold-soft); color: #8A691B; }
-    .dish-tag.pop { background: var(--terra-soft); color: var(--terracotta); }
-    .dish-tag.veg { background: var(--forest-soft); color: var(--forest); }
-    .dish-tag.spicy { background: #FEF2F2; color: #B91C1C; }
-
-    .product-name {
-      font-size: 15.5px;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.3;
-      margin-bottom: 4px;
-    }
-    .product-desc {
-      font-size: 12.5px;
-      color: var(--text-secondary);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      line-height: 1.4;
-      margin-bottom: 10px;
-    }
-    .card-price-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .product-price {
-      font-size: 15.5px;
-      font-weight: 800;
-      color: var(--forest-dark);
-      font-variant-numeric: tabular-nums;
-    }
-    .fav-inline-btn {
-      background: none;
-      border: none;
-      color: var(--text-muted);
-      cursor: pointer;
-      display: inline-flex;
-      padding: 4px;
-      border-radius: 50%;
-    }
-    .fav-inline-btn.active { color: #dc2626; }
-    .fav-inline-btn.active svg { fill: #dc2626; }
-
-    /* Right Photo + Floating Stepper */
-    .card-media-col {
-      position: relative;
-      width: 104px;
-      height: 104px;
-      flex-shrink: 0;
-    }
-    .card-img {
-      width: 100%;
-      height: 100%;
-      border-radius: 12px;
-      object-fit: cover;
-      background: var(--surface-muted);
-      border: 1px solid var(--border);
-      display: block;
-    }
-    .card-stepper-slot {
-      position: absolute;
-      bottom: 6px;
-      right: 6px;
-    }
-    .btn-add-circle {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background: var(--surface);
-      color: var(--forest-dark);
-      border: 1px solid var(--border-strong);
-      box-shadow: 0 3px 10px rgba(0,0,0,0.16);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: transform .15s, background .15s, color .15s;
-    }
-    .btn-add-circle:hover, .btn-add-circle:active {
-      background: var(--forest);
-      color: #FFFFFF;
-      border-color: var(--forest);
-      transform: scale(1.06);
-    }
-    .stepper-pill {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      background: var(--forest-dark);
-      color: #FFFFFF;
-      border-radius: 999px;
-      padding: 3px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.24);
-    }
-    .stepper-btn {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      border: none;
-      background: rgba(255,255,255,0.16);
-      color: #FFFFFF;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .stepper-btn:hover { background: var(--gold-bright); color: var(--forest-dark); }
-    .stepper-val {
-      font-size: 13px;
-      font-weight: 700;
-      min-width: 18px;
-      text-align: center;
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* ── FLOATING ORDER TRAY ── */
-    .floating-tray-bar {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%) translateY(120px);
-      width: calc(100% - 28px);
-      max-width: 480px;
-      background: var(--forest-dark);
-      color: #FFFFFF;
-      border-radius: 16px;
-      padding: 12px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      box-shadow: 0 12px 32px rgba(15, 33, 23, 0.35);
-      z-index: 999;
-      cursor: pointer;
-      transition: transform .3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .floating-tray-bar.visible { transform: translateX(-50%) translateY(0); }
-    .tray-info { display: flex; align-items: center; gap: 12px; }
-    .tray-badge {
-      background: var(--gold-bright);
-      color: var(--forest-dark);
-      font-size: 13px;
-      font-weight: 800;
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .tray-label { font-size: 11px; color: rgba(255,255,255,0.72); font-weight: 600; display: block; }
-    .tray-total { font-size: 16px; font-weight: 800; color: #FFFFFF; font-variant-numeric: tabular-nums; }
-    .tray-action-btn {
-      background: #FFFFFF;
-      color: var(--forest-dark);
-      border: none;
-      border-radius: 10px;
-      padding: 8px 14px;
-      font-size: 13px;
-      font-weight: 700;
-      font-family: inherit;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      cursor: pointer;
-    }
-
-    /* ── BOTTOM SHEET MODALS ── */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 33, 23, 0.55);
-      backdrop-filter: blur(4px);
-      z-index: 2000;
-      opacity: 0;
-      visibility: hidden;
-      transition: all .22s ease;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-    }
-    .modal-backdrop.open { opacity: 1; visibility: visible; }
-    .bottom-sheet-content {
-      background: var(--surface);
-      width: 100%;
-      max-width: 560px;
-      border-radius: 22px 22px 0 0;
-      max-height: 88vh;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 -10px 40px rgba(0,0,0,0.22);
-      transform: translateY(100%);
-      transition: transform .28s cubic-bezier(0.16, 1, 0.3, 1);
-      overflow: hidden;
-    }
-    .modal-backdrop.open .bottom-sheet-content { transform: translateY(0); }
-
-    .sheet-handle-bar {
-      width: 40px;
-      height: 4px;
-      border-radius: 2px;
-      background: var(--border-strong);
-      margin: 10px auto 2px;
-    }
-    .sheet-header {
-      padding: 12px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .sheet-title {
-      font-family: var(--font-serif);
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--forest-dark);
-    }
-    .sheet-close-btn {
-      background: var(--surface-muted);
-      border: none;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      color: var(--text);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .sheet-body { padding: 16px 20px; overflow-y: auto; flex: 1; }
-    .sheet-footer {
-      padding: 16px 20px 24px;
-      background: var(--bg);
-      border-top: 1px solid var(--border);
-    }
-
-    .cart-item-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .cart-item-row:last-child { border-bottom: none; }
-    .cart-item-title { font-weight: 700; font-size: 14px; color: var(--text); display: block; }
-    .cart-item-price { font-weight: 600; font-size: 13px; color: var(--text-secondary); }
-    .cart-item-note { font-size: 12px; color: var(--text-muted); font-style: italic; display: block; }
-
-    .bill-row { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 13px; color: var(--text-secondary); }
-    .bill-total-row {
-      display: flex; justify-content: space-between; align-items: baseline;
-      font-size: 18px; font-weight: 800; color: var(--forest-dark);
-      margin: 10px 0 14px; padding-top: 10px; border-top: 1px solid var(--border-strong);
-    }
-
-    .sheet-actions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .btn-sheet {
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
-      font-size: 13.5px;
-      font-weight: 700;
-      font-family: inherit;
-      border: none;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-    }
-    .btn-wa { background: var(--whatsapp); color: #FFFFFF; }
-    .btn-waiter { background: var(--forest-dark); color: #FFFFFF; }
-
-    .detail-img-box {
-      width: 100%;
-      height: 220px;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      margin-bottom: 14px;
-      background: var(--surface-muted);
-    }
-    .detail-img-box img { width: 100%; height: 100%; object-fit: cover; }
-    .detail-desc { font-size: 13.5px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 16px; }
-    .detail-note-input {
-      width: 100%;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 10px 12px;
-      font-size: 13.5px;
-      font-family: inherit;
-      outline: none;
-      background: var(--surface);
-    }
-    .detail-note-input:focus { border-color: var(--forest); }
-
-    .table-select-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-      margin: 12px 0;
-    }
-    .table-select-cell {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 12px 6px;
-      text-align: center;
-      cursor: pointer;
-      font-weight: 700;
-      font-size: 15px;
-    }
-    .table-select-cell.active {
-      background: var(--forest);
-      color: #FFFFFF;
-      border-color: var(--forest);
-    }
-
-    .service-options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
-    .service-btn-card {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 16px 12px;
-      text-align: center;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-      font-weight: 600;
-      font-size: 13.5px;
-      color: var(--text);
-    }
-    .service-btn-card:hover { background: var(--surface-muted); border-color: var(--forest); }
-
-    .custom-toast {
-      position: fixed;
-      top: 18px;
-      left: 50%;
-      transform: translateX(-50%) translateY(-100px);
-      background: var(--forest-dark);
-      color: #FFFFFF;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
-      z-index: 9999;
-      box-shadow: var(--shadow-md);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      transition: transform .25s ease;
-      pointer-events: none;
-    }
-    .custom-toast.show { transform: translateX(-50%) translateY(0); }
-
-    .empty-state { text-align: center; padding: 48px 16px; color: var(--text-muted); }
   </style>
 </head>
 <body>
@@ -977,24 +1243,26 @@
   <!-- ── TOPBAR ── -->
   <header class="top-header">
     <div class="top-header-inner">
-      <div class="brand-wrap" onclick="showGateway()">
-        <img src="images/logo.png" alt="Logo" class="brand-logo" onerror="this.src='images/logo_candidate.png'">
+      <a href="#" class="brand-wrap">
+        <img src="images/logo.png" alt="Bayramoğlu Logo" class="brand-logo" onerror="this.src='images/logo_candidate.png'">
         <div class="brand-titles">
           <div class="brand-name">Bayramoğlu</div>
-          <div class="brand-tagline">CrispyPo & Gözleme Mutfağı</div>
+          <div class="brand-tagline">Gözleme & Makarna</div>
         </div>
-      </div>
+      </a>
 
       <div class="header-actions">
+        <!-- Table Picker Pill -->
         <button class="header-btn table-badge-btn" onclick="openTablePickerModal()">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M3 10h18M5 10v9M19 10v9M8 10V6a4 4 0 0 1 8 0v4"/></svg>
-          <span id="headerTableLabel">Masa 1</span>
+          <span>🍽️</span> <span id="headerTableLabel">Masa 1 ▾</span>
         </button>
-        <button class="header-btn header-icon-btn" onclick="openWaiterModal()" title="Garson Çağır" aria-label="Garson Çağır">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <!-- Waiter Call -->
+        <button class="header-btn" onclick="openWaiterModal()" title="Garson & Hizmet Çağır">
+          <span>🛎️</span>
         </button>
-        <button class="header-btn header-icon-btn" onclick="openWifiModal()" title="Wi-Fi Bilgileri" aria-label="Wi-Fi">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+        <!-- Wi-Fi Pill -->
+        <button class="header-btn" onclick="openWifiModal()" title="Wi-Fi Bilgileri">
+          <span>📶</span>
         </button>
       </div>
     </div>
@@ -1003,124 +1271,174 @@
   <!-- ── 3-OPTION GATEWAY VIEW ── -->
   <section id="gatewayView" class="gateway-view">
     <div class="gateway-hero">
-      <div class="gateway-logo-frame">
-        <img src="images/logo.png" alt="Bayramoğlu" onerror="this.src='images/logo_candidate.png'">
+      <div class="gateway-logo-ring">
+        <img src="images/logo.png" alt="Logo" onerror="this.src='images/logo_candidate.png'">
       </div>
-      <div class="gateway-meta-row">
-        <span class="live-dot"></span>
-        <span>Açık • Servis Aktif</span>
-        <span style="color:var(--border-strong)">|</span>
-        <span id="gatewayRatingText">4.9 (1.200+ Yorum)</span>
+      <div class="hero-badge-row" style="margin-bottom:10px">
+        <div class="status-badge" style="background:rgba(39,174,96,0.12);color:#1e8449;border-color:rgba(39,174,96,0.35)">
+          <div class="status-badge-dot"></div>
+          <span>Açık • Servis Aktif</span>
+        </div>
+        <div class="rating-badge" id="gatewayRatingBadge" style="background:rgba(212,175,55,0.15);color:#8a6d12">
+          <span>⭐ 4.9 (1.200+ Yorum)</span>
+        </div>
       </div>
       <h1 class="gateway-title" id="gatewayHeadline">Hoş Geldiniz</h1>
       <p class="gateway-sub" id="gatewaySubheadline">Sipariş vermek veya menüyü incelemek için aşağıdan bir seçenek seçin</p>
     </div>
 
-    <div class="gateway-cards-stack" id="gatewayCardsStack"></div>
+    <div class="gateway-cards-stack" id="gatewayCardsStack">
+      <!-- 3 Gateway buttons injected by JS -->
+    </div>
   </section>
 
-  <!-- ── MENU VIEW ── -->
+  <!-- ── MENU VIEW (Shown after selecting CrispyPo or Bayramoğlu) ── -->
   <div id="menuView" style="display:none;">
     <div class="brand-switcher-bar">
       <div class="brand-switcher-inner">
         <button class="btn-back-gateway" onclick="showGateway()">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
-          <span>Ana Seçenekler</span>
+          <span>←</span> <span>Ana Seçenekler</span>
         </button>
-        <div class="brand-pills-group" id="brandSwitcherPills"></div>
+        <div class="brand-pills-group" id="brandSwitcherPills">
+          <!-- Brand switch pills injected by JS -->
+        </div>
       </div>
     </div>
 
-    <section class="menu-hero">
-      <h2 class="menu-hero-title" id="menuHeroTitle">Bayramoğlu Gözleme ve Makarna</h2>
-      <p class="menu-hero-sub" id="heroSlogan">Doğallığın ve lezzetin buluştuğu adres...</p>
-    </section>
+  <!-- ── HERO BANNER ── -->
+  <section class="hero-banner">
+    <div class="hero-content">
+      <div class="hero-badge-row">
+        <div class="status-badge">
+          <div class="status-badge-dot"></div>
+          <span>Açık • Servis Aktif</span>
+        </div>
+        <div class="rating-badge" id="heroRatingBadge">
+          <span>⭐ 4.9 (1.200+ Yorum)</span>
+        </div>
+      </div>
+      <h1 class="hero-title">Bayramoğlu Gözleme & Makarna</h1>
+      <p class="hero-sub" id="heroSlogan">Doğallığın ve lezzetin buluştuğu adres...</p>
+    </div>
+  </section>
 
-    <div class="search-filter-wrap">
-      <div class="search-bar">
-        <svg class="ico ico-sm" style="color:var(--text-muted)" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="menuSearchInput" class="search-input" placeholder="Menüde lezzet ara..." oninput="handleSearchInput(this.value)">
-        <button id="searchClearBtn" class="search-clear-btn" onclick="clearSearch()" aria-label="Temizle">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+  <!-- ── SEARCH & FILTER BOX ── -->
+  <div class="search-filter-wrap">
+    <div class="search-box-card">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="menuSearchInput" class="search-input" placeholder="Menüde lezzet ara (Örn: Kıymalı, Alfredo, Kaşarlı)..." oninput="handleSearchInput(this.value)">
+      <button id="searchClearBtn" class="search-clear-btn" onclick="clearSearch()">✕</button>
+      <div class="sort-select-wrap">
         <select id="sortSelect" class="sort-select" onchange="handleSortChange(this.value)">
           <option value="default">Önerilen</option>
-          <option value="price-asc">Artan Fiyat</option>
-          <option value="price-desc">Azalan Fiyat</option>
-          <option value="name-asc">A - Z</option>
+          <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+          <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+          <option value="name-asc">İsim: A - Z</option>
         </select>
-      </div>
-
-      <div class="filter-chips-row">
-        <button class="chip-btn active" data-tag="all" onclick="applyTagFilter('all', this)">Tümü</button>
-        <button class="chip-btn" data-tag="populer" onclick="applyTagFilter('populer', this)">Popüler</button>
-        <button class="chip-btn" data-tag="sefin-secimi" onclick="applyTagFilter('sefin-secimi', this)">Şefin Seçimi</button>
-        <button class="chip-btn" data-tag="favorites" onclick="applyTagFilter('favorites', this)">
-          <span>Favorilerim</span>
-          <span class="chip-badge" id="favCountBadge">0</span>
-        </button>
-        <button class="chip-btn" data-tag="vejetaryen" onclick="applyTagFilter('vejetaryen', this)">Vejetaryen</button>
-        <button class="chip-btn" data-tag="acili" onclick="applyTagFilter('acili', this)">Acılı</button>
       </div>
     </div>
 
-    <nav class="category-sticky-bar">
-      <div class="category-scroll" id="categoryScrollPills"></div>
-    </nav>
-
-    <main class="menu-main-wrap" id="menuContainer"></main>
+    <!-- Filter Chips -->
+    <div class="filter-chips-row">
+      <button class="chip-btn active" data-tag="all" onclick="applyTagFilter('all', this)">
+        <span>🌟 Tümü</span>
+      </button>
+      <button class="chip-btn" data-tag="populer" onclick="applyTagFilter('populer', this)">
+        <span>⭐ Popüler</span>
+      </button>
+      <button class="chip-btn" data-tag="sefin-secimi" onclick="applyTagFilter('sefin-secimi', this)">
+        <span>👨‍🍳 Şefin Seçimi</span>
+      </button>
+      <button class="chip-btn" data-tag="favorites" onclick="applyTagFilter('favorites', this)">
+        <span>❤️ Favorilerim</span>
+        <span class="chip-badge" id="favCountBadge">0</span>
+      </button>
+      <button class="chip-btn" data-tag="vejetaryen" onclick="applyTagFilter('vejetaryen', this)">
+        <span>🥬 Vejetaryen</span>
+      </button>
+      <button class="chip-btn" data-tag="acili" onclick="applyTagFilter('acili', this)">
+        <span>🌶️ Acılı</span>
+      </button>
+    </div>
   </div>
 
-  <!-- ── FLOATING ORDER TRAY ── -->
+  <!-- ── STICKY CATEGORY NAV ── -->
+  <nav class="category-sticky-bar">
+    <div class="category-scroll" id="categoryScrollPills">
+      <!-- Injected by JavaScript -->
+    </div>
+  </nav>
+
+  <!-- ── PRODUCTS SECTION ── -->
+  <main class="menu-main-wrap" id="menuContainer">
+    <!-- Categories & Products injected by JavaScript -->
+  </main>
+
+  </div><!-- /#menuView -->
+
+  <!-- ── FLOATING ORDER TRAY (SEPET) ── -->
   <div class="floating-tray-bar" id="floatingTray" onclick="openOrderTrayModal()">
     <div class="tray-info">
-      <div class="tray-badge num" id="trayItemCount">0</div>
-      <div>
-        <span class="tray-label">Masa Siparişiniz</span>
+      <div class="tray-badge" id="trayItemCount">0</div>
+      <div class="tray-text-wrap">
+        <span class="tray-label">Masa Siparişi</span>
         <span class="tray-total" id="trayTotalPrice">0 ₺</span>
       </div>
     </div>
-    <button class="tray-action-btn" type="button">
-      <span>Siparişi Gör</span>
-      <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+    <button class="tray-action-btn">
+      <span>Siparişi İncele</span> →
     </button>
   </div>
 
-  <!-- ── ORDER TRAY MODAL ── -->
+  <!-- ── ORDER TRAY BOTTOM SHEET MODAL ── -->
   <div class="modal-backdrop" id="trayModal" onclick="closeSheetOnBackdrop(event, 'trayModal')">
     <div class="bottom-sheet-content">
       <div class="sheet-handle-bar"></div>
       <div class="sheet-header">
-        <div class="sheet-title">Masa Siparişiniz</div>
-        <button class="sheet-close-btn" onclick="closeModal('trayModal')">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+        <div class="sheet-title">
+          <span>🛒</span> <span>Masa Siparişiniz</span>
+        </div>
+        <button class="sheet-close-btn" onclick="closeModal('trayModal')">✕</button>
       </div>
+
       <div class="sheet-body">
-        <div style="background:var(--surface-muted);border-radius:var(--radius-md);padding:10px 14px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between">
-          <span style="font-size:13px;font-weight:600;color:var(--text-secondary)">Seçili Masa</span>
-          <button class="header-btn table-badge-btn" onclick="openTablePickerModal()" style="height:28px;font-size:12px">
-            <span id="trayTableIndicator">Masa 1</span>
+        <div style="background:#f4f7f4;border-radius:var(--radius-md);padding:10px 14px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between">
+          <span style="font-size:13px;font-weight:700;color:var(--primary-dark)">Seçili Masa:</span>
+          <button class="header-btn table-badge-btn" onclick="openTablePickerModal()" style="font-size:12px;padding:4px 10px;">
+            <span id="trayTableIndicator">Masa 1</span> ▾
           </button>
         </div>
-        <div id="cartItemsList"></div>
-        <div style="margin-top:14px">
-          <label style="font-size:12px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:6px">Mutfak / Garson Notu (Opsiyonel)</label>
-          <input type="text" id="orderGeneralNote" class="detail-note-input" placeholder="Örn: Acısız olsun, servis rica ederiz...">
+
+        <div id="cartItemsList">
+          <!-- Cart items injected here -->
+        </div>
+
+        <div style="margin-top:16px">
+          <label style="font-size:12px;font-weight:700;color:var(--text-muted);display:block;margin-bottom:6px">Mutfak / Garson Notu (Opsiyonel):</label>
+          <input type="text" id="orderGeneralNote" class="detail-note-input" placeholder="Örn: İçecekler yemekle birlikte gelsin, acı sos rica ederiz..." style="margin-bottom:0">
         </div>
       </div>
+
       <div class="sheet-footer">
-        <div class="bill-row"><span>Ara Toplam</span><span id="billSubtotal" class="num">0 ₺</span></div>
-        <div class="bill-row"><span>Masa Servisi</span><span style="color:#15803d;font-weight:600">Ücretsiz</span></div>
-        <div class="bill-total-row"><span>Toplam Tutar</span><span id="billGrandTotal" class="num">0 ₺</span></div>
+        <div class="bill-row">
+          <span>Ara Toplam</span>
+          <span id="billSubtotal">0 ₺</span>
+        </div>
+        <div class="bill-row">
+          <span>Servis & Masa Ücreti</span>
+          <span style="color:#27ae60;font-weight:700">Ücretsiz (0 ₺)</span>
+        </div>
+        <div class="bill-total-row">
+          <span>Genel Toplam</span>
+          <span id="billGrandTotal" style="color:var(--primary)">0 ₺</span>
+        </div>
+
         <div class="sheet-actions-grid">
-          <button class="btn-sheet btn-wa" onclick="sendOrderByWhatsapp()">
-            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            <span>WhatsApp İle İlet</span>
+          <button class="btn-sheet-action btn-whatsapp-order" onclick="sendOrderByWhatsapp()">
+            <span>💬</span> <span>WhatsApp İle İlet</span>
           </button>
-          <button class="btn-sheet btn-waiter" onclick="notifyWaiterOrder()">
-            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-            <span>Garsona Bildir</span>
+          <button class="btn-sheet-action btn-waiter-notify" onclick="notifyWaiterOrder()">
+            <span>🛎️</span> <span>Garsona Bildir</span>
           </button>
         </div>
       </div>
@@ -1133,27 +1451,29 @@
       <div class="sheet-handle-bar"></div>
       <div class="sheet-header">
         <div class="sheet-title" id="detailTitle">Ürün Detayı</div>
-        <button class="sheet-close-btn" onclick="closeModal('detailModal')">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+        <button class="sheet-close-btn" onclick="closeModal('detailModal')">✕</button>
       </div>
+
       <div class="sheet-body">
-        <div class="detail-img-box"><img id="detailImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Ürün" onerror="this.onerror=null;if(window.FALLBACK_PLATE_SVG)this.src=window.FALLBACK_PLATE_SVG"></div>
-        <div class="card-tag-line" id="detailTags" style="margin-bottom:8px"></div>
+        <div class="detail-img-box">
+          <img id="detailImg" src="" alt="Ürün Görseli">
+        </div>
+        <div class="detail-tags-row" id="detailTags"></div>
         <p class="detail-desc" id="detailDesc"></p>
-        <label style="font-size:12px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:6px">Özel Notunuz (Opsiyonel)</label>
-        <input type="text" id="detailNoteInput" class="detail-note-input" placeholder="Örn: Az pişmiş, ekstra soslu...">
+
+        <label style="font-size:12px;font-weight:700;color:var(--text-muted);display:block;margin-bottom:6px">Özel Notunuz (Opsiyonel):</label>
+        <input type="text" id="detailNoteInput" class="detail-note-input" placeholder="Örn: Az pişmiş, ekstra peynirli, yanında ketçap...">
       </div>
+
       <div class="sheet-footer">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
-          <div class="stepper-pill" style="padding:4px 6px">
-            <button class="stepper-btn" onclick="stepDetailQty(-1)" style="width:32px;height:32px">−</button>
-            <span class="stepper-val" id="detailQtyVal" style="font-size:15px;min-width:26px">1</span>
-            <button class="stepper-btn" onclick="stepDetailQty(1)" style="width:32px;height:32px">+</button>
+          <div class="stepper-active-box" style="padding:6px 10px">
+            <button class="stepper-btn" onclick="stepDetailQty(-1)">−</button>
+            <span class="stepper-val" id="detailQtyVal" style="font-size:16px;min-width:28px">1</span>
+            <button class="stepper-btn" onclick="stepDetailQty(1)">+</button>
           </div>
-          <button class="btn-sheet btn-waiter" onclick="addDetailToCart()" style="flex:1;justify-content:space-between;padding:12px 18px">
-            <span>Sepete Ekle</span>
-            <span id="detailTotalPrice" class="num">0 ₺</span>
+          <button class="btn-add-initial" id="detailAddBtn" onclick="addDetailToCart()" style="flex:1;padding:14px;font-size:15px;justify-content:center">
+            <span>Sepete Ekle</span> • <span id="detailTotalPrice">0 ₺</span>
           </button>
         </div>
       </div>
@@ -1165,19 +1485,19 @@
     <div class="bottom-sheet-content">
       <div class="sheet-handle-bar"></div>
       <div class="sheet-header">
-        <div class="sheet-title">Masa Seçimi</div>
-        <button class="sheet-close-btn" onclick="closeModal('tableModal')">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+        <div class="sheet-title"><span>🍽️</span> <span>Masa Seçimi</span></div>
+        <button class="sheet-close-btn" onclick="closeModal('tableModal')">✕</button>
       </div>
       <div class="sheet-body">
-        <p style="font-size:13px;color:var(--text-secondary)">Oturduğunuz masa numarasını seçin:</p>
-        <div class="table-select-grid" id="tableGridContainer"></div>
-        <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border)">
-          <label style="font-size:12px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:6px">Farklı masa veya paket servis</label>
+        <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px">Lütfen oturduğunuz masa numarasını seçiniz:</p>
+        <div class="table-select-grid" id="tableGridContainer">
+          <!-- Table cells injected by JS -->
+        </div>
+        <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:14px">
+          <label style="font-size:12px;font-weight:700;color:var(--text-muted);display:block;margin-bottom:6px">Farklı bir masa veya paket servisi:</label>
           <div style="display:flex;gap:8px">
-            <input type="text" id="manualTableInput" class="detail-note-input" placeholder="Örn: Bahçe 2 veya Paket">
-            <button class="btn-sheet btn-waiter" onclick="saveManualTable()" style="white-space:nowrap">Kaydet</button>
+            <input type="text" id="manualTableInput" class="detail-note-input" placeholder="Örn: Bahçe 4 veya Paket" style="margin-bottom:0">
+            <button class="btn-add-initial" onclick="saveManualTable()" style="white-space:nowrap">Kaydet</button>
           </div>
         </div>
       </div>
@@ -1189,30 +1509,28 @@
     <div class="bottom-sheet-content">
       <div class="sheet-handle-bar"></div>
       <div class="sheet-header">
-        <div class="sheet-title">Garson & Hizmet Çağır</div>
-        <button class="sheet-close-btn" onclick="closeModal('waiterModal')">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+        <div class="sheet-title"><span>🛎️</span> <span>Garson & Hizmet Çağır</span></div>
+        <button class="sheet-close-btn" onclick="closeModal('waiterModal')">✕</button>
       </div>
       <div class="sheet-body">
-        <p style="font-size:13px;color:var(--text-secondary)">Masanıza talep iletmek için bir seçenek seçin:</p>
+        <p style="font-size:13px;color:var(--text-muted);margin-bottom:14px">Masanıza garson veya hesap istemek için tek dokunuşla bildirin:</p>
         <div class="service-options-grid">
-          <button class="service-btn-card" onclick="triggerServiceCall('Garson Masaya Çağrıldı')">
-            <svg class="ico" style="width:24px;height:24px;color:var(--forest)" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-            <span>Garson Çağır</span>
-          </button>
-          <button class="service-btn-card" onclick="triggerServiceCall('Hesap İstendi (Kredi Kartı)')">
-            <svg class="ico" style="width:24px;height:24px;color:var(--forest)" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-            <span>Hesap (Kart)</span>
-          </button>
-          <button class="service-btn-card" onclick="triggerServiceCall('Hesap İstendi (Nakit)')">
-            <svg class="ico" style="width:24px;height:24px;color:var(--forest)" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
-            <span>Hesap (Nakit)</span>
-          </button>
-          <button class="service-btn-card" onclick="triggerServiceCall('Servis / Peçete İstendi')">
-            <svg class="ico" style="width:24px;height:24px;color:var(--forest)" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
-            <span>Peçete / Servis</span>
-          </button>
+          <div class="service-btn-card" onclick="triggerServiceCall('Garson Masaya Çağrıldı')">
+            <span class="service-icon">🙋‍♂️</span>
+            <span class="service-title">Garson Çağır</span>
+          </div>
+          <div class="service-btn-card" onclick="triggerServiceCall('Hesap İstendi (Kredi Kartı)')">
+            <span class="service-icon">💳</span>
+            <span class="service-title">Hesap (Kredi Kartı)</span>
+          </div>
+          <div class="service-btn-card" onclick="triggerServiceCall('Hesap İstendi (Nakit)')">
+            <span class="service-icon">💵</span>
+            <span class="service-title">Hesap (Nakit)</span>
+          </div>
+          <div class="service-btn-card" onclick="triggerServiceCall('Servis / Peçete İstendi')">
+            <span class="service-icon">🧂</span>
+            <span class="service-title">Peçete / Servis</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1223,34 +1541,38 @@
     <div class="bottom-sheet-content">
       <div class="sheet-handle-bar"></div>
       <div class="sheet-header">
-        <div class="sheet-title">Kablosuz Ağ (Wi-Fi)</div>
-        <button class="sheet-close-btn" onclick="closeModal('wifiModal')">
-          <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+        <div class="sheet-title"><span>📶</span> <span>Kablosuz Ağ (Wi-Fi)</span></div>
+        <button class="sheet-close-btn" onclick="closeModal('wifiModal')">✕</button>
       </div>
       <div class="sheet-body" style="text-align:center">
-        <div style="background:var(--surface-muted);border-radius:var(--radius-lg);padding:22px 16px;margin:8px 0 18px;border:1px solid var(--border)">
-          <div style="font-size:11.5px;color:var(--text-muted);text-transform:uppercase;font-weight:700;letter-spacing:0.05em">Ağ Adı (SSID)</div>
-          <div style="font-size:18px;font-weight:700;color:var(--forest-dark);margin:4px 0 14px" id="wifiSsidDisplay">Bayramoglu_Misafir</div>
-          <div style="font-size:11.5px;color:var(--text-muted);text-transform:uppercase;font-weight:700;letter-spacing:0.05em">Şifre</div>
-          <div style="font-size:20px;font-weight:700;color:var(--forest);letter-spacing:1px;font-family:monospace;margin-top:4px" id="wifiPassDisplay">lezzetinadresi</div>
+        <div style="background:#eef5ee;border-radius:var(--radius-lg);padding:24px 16px;margin:10px 0 20px;border:1px solid var(--border)">
+          <div style="font-size:32px;margin-bottom:8px">📶</div>
+          <div style="font-size:12px;color:var(--text-muted);text-transform:uppercase;font-weight:700">Ağ Adı (SSID)</div>
+          <div style="font-size:18px;font-weight:800;color:var(--primary-dark);margin:4px 0 14px" id="wifiSsidDisplay">Bayramoglu_Misafir</div>
+
+          <div style="font-size:12px;color:var(--text-muted);text-transform:uppercase;font-weight:700">Şifre</div>
+          <div style="font-size:22px;font-weight:900;color:var(--primary);letter-spacing:1px;font-family:monospace" id="wifiPassDisplay">lezzetinadresi</div>
         </div>
-        <button class="btn-sheet btn-waiter" onclick="copyWifiPassword()" style="width:100%">Şifreyi Kopyala</button>
+        <button class="btn-sheet-action btn-waiter-notify" onclick="copyWifiPassword()" style="width:100%;justify-content:center">
+          <span>📋</span> <span>Şifreyi Kopyala</span>
+        </button>
       </div>
     </div>
   </div>
 
   <!-- ── TOAST ── -->
   <div class="custom-toast" id="appToast">
-    <svg class="ico ico-sm" style="color:#4ade80" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+    <span id="toastIcon">✨</span>
     <span id="toastMsg">Bildirim</span>
   </div>
 
+  <!-- ── JAVASCRIPT APPLICATION ── -->
   <script>
+    // State
     let MENU_DATA = { restaurant: {}, gateway: {}, categories: [], products: [] };
-    let ACTIVE_MENU_GROUP = null;
+    let ACTIVE_MENU_GROUP = null; // 'crispypo' or 'bayramoglu' or null (gateway)
     let CURRENT_TABLE = '1';
-    let CART = {};
+    let CART = {}; // { [productId]: { product, qty, note } }
     let FAVORITES = new Set(JSON.parse(localStorage.getItem('bayramoglu_favs') || '[]'));
     let ACTIVE_FILTER_TAG = 'all';
     let SEARCH_QUERY = '';
@@ -1258,46 +1580,49 @@
     let ACTIVE_DETAIL_PRODUCT = null;
     let ACTIVE_DETAIL_QTY = 1;
 
-    const FALLBACK_PLATE_SVG = window.FALLBACK_PLATE_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><rect width="200" height="200" fill="#F3EFE9"/><circle cx="100" cy="100" r="46" fill="none" stroke="#D9D1C5" stroke-width="3"/><circle cx="100" cy="100" r="32" fill="none" stroke="#D9D1C5" stroke-width="1.5"/></svg>`
-    );
-
-    const BRAND_PREVIEW_PHOTOS = {
-      crispypo: 'https://images.unsplash.com/photo-1615557960916-5f4791effe9d?auto=format&fit=crop&w=400&q=80',
-      bayramoglu: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=400&q=80'
-    };
-
-    function playChime(type = 'pop') {
+    // Web Audio Chime synthesizer for instant tactile sound without external mp3
+    function playChime(type = 'success') {
       try {
         const ctx = new (window.AudioContext || window.webkitAudioContext)();
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();
         osc.connect(gain);
         gain.connect(ctx.destination);
+
         if (type === 'success') {
-          osc.frequency.setValueAtTime(587.33, ctx.currentTime);
-          osc.frequency.setValueAtTime(880.00, ctx.currentTime + 0.09);
-          gain.gain.setValueAtTime(0.09, ctx.currentTime);
-          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);
-          osc.start(); osc.stop(ctx.currentTime + 0.35);
-        } else {
-          osc.frequency.setValueAtTime(460, ctx.currentTime);
-          gain.gain.setValueAtTime(0.05, ctx.currentTime);
-          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.12);
-          osc.start(); osc.stop(ctx.currentTime + 0.12);
+          osc.frequency.setValueAtTime(587.33, ctx.currentTime); // D5
+          osc.frequency.setValueAtTime(880.00, ctx.currentTime + 0.1); // A5
+          gain.gain.setValueAtTime(0.12, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.4);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.4);
+        } else if (type === 'pop') {
+          osc.frequency.setValueAtTime(440, ctx.currentTime);
+          gain.gain.setValueAtTime(0.08, ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.15);
+          osc.start();
+          osc.stop(ctx.currentTime + 0.15);
         }
       } catch(e) {}
     }
 
+    // INIT
     window.addEventListener('DOMContentLoaded', async () => {
+      // 1. Resolve table from URL (?masa=3 or ?table=3)
       const params = new URLSearchParams(window.location.search);
       const urlTable = params.get('masa') || params.get('table') || params.get('m');
-      if (urlTable) setTable(urlTable, false);
-      else setTable(sessionStorage.getItem('bayramoglu_table') || '1', false);
+      if (urlTable) {
+        setTable(urlTable, false);
+      } else {
+        const savedTable = sessionStorage.getItem('bayramoglu_table') || '1';
+        setTable(savedTable, false);
+      }
 
+      // 2. Load Menu Data
       await loadMenuData();
-      renderGateway();
 
+      // 3. Render gateway & check optional ?menu= deep link
+      renderGateway();
       const menuParam = params.get('menu');
       if (menuParam && (menuParam === 'crispypo' || menuParam === 'bayramoglu')) {
         openMenuGroup(menuParam);
@@ -1315,15 +1640,18 @@
           MENU_DATA = await res.json();
           applyRestaurantInfo();
         }
-      } catch(e) {}
+      } catch (err) {
+        console.warn('API error, using cached or fallback', err);
+      }
     }
 
     function applyRestaurantInfo() {
       const r = MENU_DATA.restaurant || {};
       if (r.slogan) document.getElementById('heroSlogan').textContent = r.slogan;
       if (r.google_rating) {
-        const cleanRating = String(r.google_rating).replace('⭐', '').trim();
-        document.getElementById('gatewayRatingText').textContent = cleanRating;
+        document.getElementById('heroRatingBadge').innerHTML = `<span>⭐ ${r.google_rating}</span>`;
+        const gwR = document.getElementById('gatewayRatingBadge');
+        if (gwR) gwR.innerHTML = `<span>⭐ ${r.google_rating}</span>`;
       }
       if (r.wifi_ssid) document.getElementById('wifiSsidDisplay').textContent = r.wifi_ssid;
       if (r.wifi_password) document.getElementById('wifiPassDisplay').textContent = r.wifi_password;
@@ -1333,9 +1661,10 @@
     function setTable(tableNum, save = true) {
       CURRENT_TABLE = String(tableNum);
       if (save) sessionStorage.setItem('bayramoglu_table', CURRENT_TABLE);
+      const label = `Masa ${CURRENT_TABLE} ▾`;
       const hEl = document.getElementById('headerTableLabel');
       const tEl = document.getElementById('trayTableIndicator');
-      if (hEl) hEl.textContent = `Masa ${CURRENT_TABLE}`;
+      if (hEl) hEl.textContent = label;
       if (tEl) tEl.textContent = `Masa ${CURRENT_TABLE}`;
     }
 
@@ -1350,7 +1679,7 @@
         cell.onclick = () => {
           setTable(i);
           closeModal('tableModal');
-          showToast(`Masa ${i} seçildi`);
+          showToast(`✅ Masa ${i} olarak güncellendi!`);
         };
         container.appendChild(cell);
       }
@@ -1361,41 +1690,52 @@
       if (val) {
         setTable(val);
         closeModal('tableModal');
-        showToast(`Konum güncellendi: ${val}`);
+        showToast(`✅ Masa/Konum: ${val} olarak seçildi!`);
       }
     }
 
-    // ── 3-OPTION GATEWAY ──
+    // ── 3-OPTION GATEWAY ENGINE ──
     function renderGateway() {
       const gw = MENU_DATA.gateway || {};
-      if (gw.headline) document.getElementById('gatewayHeadline').textContent = gw.headline;
-      if (gw.subheadline) document.getElementById('gatewaySubheadline').textContent = gw.subheadline;
+      const headlineEl = document.getElementById('gatewayHeadline');
+      const subEl = document.getElementById('gatewaySubheadline');
+      if (headlineEl && gw.headline) headlineEl.textContent = gw.headline;
+      if (subEl && gw.subheadline) subEl.textContent = gw.subheadline;
 
       const stack = document.getElementById('gatewayCardsStack');
+      if (!stack) return;
       stack.innerHTML = '';
 
       const defaultButtons = [
         {
-          id: 'whatsapp', type: 'whatsapp',
+          id: 'whatsapp',
+          type: 'whatsapp',
           title: 'WhatsApp Hızlı Sipariş Ver',
           subtitle: 'Direkt hattımızdan hızlıca siparişinizi iletin veya bilgi alın',
           badge: 'HIZLI İLETİŞİM',
+          icon: '💬',
           phone: (MENU_DATA.restaurant && MENU_DATA.restaurant.phone1) || '0541 553 77 58',
           message: 'Merhaba, hızlı sipariş vermek istiyorum.',
           enabled: true
         },
         {
-          id: 'crispypo', type: 'menu', menuGroup: 'crispypo',
+          id: 'crispypo',
+          type: 'menu',
+          menuGroup: 'crispypo',
           title: 'CrispyPo Chicken Burger',
-          subtitle: 'Çıtır tavuk burgerler, özel soslar ve avantajlı menüler',
+          subtitle: 'Çıtır tavuk burgerler, özel soslar, menüler ve atıştırmalıklar',
           badge: 'CHICKEN BURGER',
+          icon: '🍔',
           enabled: true
         },
         {
-          id: 'bayramoglu', type: 'menu', menuGroup: 'bayramoglu',
+          id: 'bayramoglu',
+          type: 'menu',
+          menuGroup: 'bayramoglu',
           title: 'Bayramoğlu Gözleme ve Makarna',
           subtitle: 'El açması gözlemeler, taze makarnalar, tost ve wrap çeşitleri',
           badge: 'GÖZLEME & MAKARNA',
+          icon: '🥙',
           enabled: true
         }
       ];
@@ -1404,48 +1744,38 @@
       buttons.filter(b => b.enabled !== false).forEach((btn, idx) => {
         const card = document.createElement('button');
         card.type = 'button';
+        let variantClass = 'gateway-card-bayramoglu';
+        if (btn.type === 'whatsapp') variantClass = 'gateway-card-whatsapp';
+        else if (btn.menuGroup === 'crispypo') variantClass = 'gateway-card-crispypo';
 
-        if (btn.type === 'whatsapp') {
-          card.className = 'gw-card gw-card-whatsapp';
-          card.innerHTML = `
-            <div class="gw-wa-icon-box">
-              <svg class="ico" style="width:24px;height:24px" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            </div>
-            <div class="gw-body">
-              <div class="gw-kicker">${btn.badge || 'HIZLI İLETİŞİM'}</div>
-              <div class="gw-title">${btn.title}</div>
-              <div class="gw-sub">${btn.subtitle || ''}</div>
-            </div>
-            <div class="gw-arrow">
-              <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </div>
-          `;
-        } else {
-          const isCrispy = btn.menuGroup === 'crispypo';
-          card.className = `gw-card ${isCrispy ? 'gw-card-crispy' : ''}`;
+        card.className = `gateway-card ${variantClass}`;
+
+        let countText = '';
+        if (btn.type === 'menu' && btn.menuGroup) {
           const catIds = new Set((MENU_DATA.categories || [])
             .filter(c => (c.menuGroup || 'bayramoglu') === btn.menuGroup)
             .map(c => typeof c === 'string' ? c : c.id));
           const pCount = (MENU_DATA.products || []).filter(p => p.active !== false && catIds.has(p.category)).length;
-          const previewImg = BRAND_PREVIEW_PHOTOS[btn.menuGroup] || BRAND_PREVIEW_PHOTOS.bayramoglu;
-
-          card.innerHTML = `
-            <img src="${previewImg}" alt="${btn.title}" class="gw-media-thumb" onerror="this.onerror=null;this.src=FALLBACK_PLATE_SVG">
-            <div class="gw-body">
-              <div class="gw-kicker">${btn.badge || (idx + 1) + '. SEÇENEK'} · ${pCount} Çeşit</div>
-              <div class="gw-title">${btn.title}</div>
-              <div class="gw-sub">${btn.subtitle || ''}</div>
-            </div>
-            <div class="gw-arrow">
-              <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
-            </div>
-          `;
+          countText = ` • ${pCount} çeşit`;
         }
+
+        card.innerHTML = `
+          <div class="gw-icon-box">${btn.icon || '🍽️'}</div>
+          <div class="gw-content">
+            <span class="gw-badge">${btn.badge || (idx + 1) + '. SEÇENEK'}${countText}</span>
+            <div class="gw-title">${btn.title}</div>
+            <div class="gw-sub">${btn.subtitle || ''}</div>
+          </div>
+          <div class="gw-arrow">${btn.type === 'whatsapp' ? '↗' : '→'}</div>
+        `;
 
         card.onclick = () => {
           playChime('pop');
-          if (btn.type === 'whatsapp') openWhatsappQuickOrder(btn);
-          else openMenuGroup(btn.menuGroup || 'bayramoglu', btn.title, btn.subtitle);
+          if (btn.type === 'whatsapp') {
+            openWhatsappQuickOrder(btn);
+          } else {
+            openMenuGroup(btn.menuGroup || 'bayramoglu', btn.title, btn.subtitle);
+          }
         };
         stack.appendChild(card);
       });
@@ -1457,9 +1787,10 @@
       const phone = rawPhone.replace(/[^0-9]/g, '');
       const targetPhone = phone.startsWith('90') ? phone : ('90' + phone.replace(/^0/, ''));
       const baseMsg = (btn && btn.message) || 'Merhaba, hızlı sipariş vermek istiyorum.';
-      const fullMsg = `Masa ${CURRENT_TABLE}\n${baseMsg}`;
+      const fullMsg = `🛎️ *Masa ${CURRENT_TABLE}*
+${baseMsg}`;
       window.open(`https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodeURIComponent(fullMsg)}`, '_blank');
-      showToast('WhatsApp sipariş hattı açılıyor');
+      showToast('💬 WhatsApp hızlı sipariş hattı açılıyor...');
     }
 
     function showGateway() {
@@ -1474,41 +1805,51 @@
       document.getElementById('gatewayView').style.display = 'none';
       document.getElementById('menuView').style.display = 'block';
 
+      // Reset search & tag filters cleanly on switch
       SEARCH_QUERY = '';
       const searchInp = document.getElementById('menuSearchInput');
       if (searchInp) {
         searchInp.value = '';
         searchInp.placeholder = groupId === 'crispypo'
-          ? 'Burger, menü veya çıtır tavuk ara...'
-          : 'Gözleme, makarna, tost veya wrap ara...';
+          ? 'Menüde lezzet ara (Örn: Chicken Burger, Cheddar, Tenders)...'
+          : 'Menüde lezzet ara (Örn: Kıymalı, Alfredo, Kaşarlı)...';
       }
-      document.getElementById('searchClearBtn').style.display = 'none';
+      const clearBtn = document.getElementById('searchClearBtn');
+      if (clearBtn) clearBtn.style.display = 'none';
       ACTIVE_FILTER_TAG = 'all';
       document.querySelectorAll('.chip-btn').forEach(b => b.classList.toggle('active', b.dataset.tag === 'all'));
 
+      // Update Hero Title/Subtitle for selected brand
       const gwButtons = (MENU_DATA.gateway && MENU_DATA.gateway.buttons) || [];
-      const matched = gwButtons.find(b => b.menuGroup === groupId);
-      document.getElementById('menuHeroTitle').textContent =
-        customTitle || (matched && matched.title) || (groupId === 'crispypo' ? 'CrispyPo Chicken Burger' : 'Bayramoğlu Gözleme ve Makarna');
-      document.getElementById('heroSlogan').textContent =
-        customSub || (matched && matched.subtitle) || (MENU_DATA.restaurant && MENU_DATA.restaurant.slogan) || '';
+      const matchedBtn = gwButtons.find(b => b.menuGroup === groupId);
+      const heroTitleEl = document.querySelector('#menuView .hero-title');
+      const heroSubEl = document.getElementById('heroSlogan');
+      if (heroTitleEl) {
+        heroTitleEl.textContent = customTitle || (matchedBtn && matchedBtn.title) || (groupId === 'crispypo' ? 'CrispyPo Chicken Burger' : 'Bayramoğlu Gözleme & Makarna');
+      }
+      if (heroSubEl) {
+        heroSubEl.textContent = customSub || (matchedBtn && matchedBtn.subtitle) || (MENU_DATA.restaurant && MENU_DATA.restaurant.slogan) || '';
+      }
 
+      // Render brand switcher pills
       const pillsBox = document.getElementById('brandSwitcherPills');
-      pillsBox.innerHTML = '';
-      gwButtons.filter(b => b.type === 'menu' && b.enabled !== false).forEach(b => {
-        const pill = document.createElement('button');
-        pill.className = `brand-pill-tab ${b.menuGroup === groupId ? 'active' : ''}`;
-        pill.textContent = b.title;
-        pill.onclick = () => openMenuGroup(b.menuGroup, b.title, b.subtitle);
-        pillsBox.appendChild(pill);
-      });
+      if (pillsBox) {
+        pillsBox.innerHTML = '';
+        gwButtons.filter(b => b.type === 'menu' && b.enabled !== false).forEach(b => {
+          const pill = document.createElement('button');
+          pill.className = `brand-pill-tab ${b.menuGroup === groupId ? 'active' : ''}`;
+          pill.innerHTML = `${b.icon || ''} ${b.title}`;
+          pill.onclick = () => openMenuGroup(b.menuGroup, b.title, b.subtitle);
+          pillsBox.appendChild(pill);
+        });
+      }
 
       renderCategories();
       renderProducts();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // ── CATEGORIES ──
+    // ── RENDER CATEGORIES ──
     function renderCategories() {
       const bar = document.getElementById('categoryScrollPills');
       if (!bar) return;
@@ -1518,11 +1859,13 @@
       cats.forEach((c, idx) => {
         const catId = typeof c === 'string' ? c : c.id;
         const catName = typeof c === 'string' ? c : c.name;
+        const catIcon = (typeof c === 'object' && c.icon) ? c.icon : '🍽️';
         const count = (MENU_DATA.products || []).filter(p => p.category === catId && p.active !== false).length;
 
         const pill = document.createElement('div');
         pill.className = `cat-nav-pill ${idx === 0 ? 'active' : ''}`;
-        pill.innerHTML = `<span>${catName}</span> <span class="cat-count num">${count}</span>`;
+        pill.dataset.cat = catId;
+        pill.innerHTML = `<span>${catIcon}</span> <span>${catName}</span> <span class="cat-count">(${count})</span>`;
         pill.onclick = () => {
           document.querySelectorAll('.cat-nav-pill').forEach(el => el.classList.remove('active'));
           pill.classList.add('active');
@@ -1533,7 +1876,7 @@
       });
     }
 
-    // ── PRODUCTS ──
+    // ── RENDER PRODUCTS ──
     function renderProducts() {
       const main = document.getElementById('menuContainer');
       if (!main) return;
@@ -1543,35 +1886,49 @@
       const allowedCatIds = new Set((MENU_DATA.categories || [])
         .filter(c => !ACTIVE_MENU_GROUP || ((c.menuGroup || 'bayramoglu') === ACTIVE_MENU_GROUP))
         .map(c => typeof c === 'string' ? c : c.id));
-
       let allProducts = (MENU_DATA.products || []).filter(p => p.active !== false && allowedCatIds.has(p.category));
 
+      // Filter by Search
       if (q) {
         allProducts = allProducts.filter(p =>
           p.name.toLowerCase().includes(q) || (p.description && p.description.toLowerCase().includes(q))
         );
       }
 
-      if (ACTIVE_FILTER_TAG === 'populer') allProducts = allProducts.filter(p => p.tags && p.tags.includes('populer'));
-      else if (ACTIVE_FILTER_TAG === 'sefin-secimi') allProducts = allProducts.filter(p => p.tags && p.tags.includes('sefin-secimi'));
-      else if (ACTIVE_FILTER_TAG === 'favorites') allProducts = allProducts.filter(p => FAVORITES.has(p.id));
-      else if (ACTIVE_FILTER_TAG === 'vejetaryen') allProducts = allProducts.filter(p => p.tags && p.tags.includes('vejetaryen'));
-      else if (ACTIVE_FILTER_TAG === 'acili') allProducts = allProducts.filter(p => p.tags && p.tags.includes('acili'));
+      // Filter by Tags
+      if (ACTIVE_FILTER_TAG === 'populer') {
+        allProducts = allProducts.filter(p => p.tags && p.tags.includes('populer'));
+      } else if (ACTIVE_FILTER_TAG === 'sefin-secimi') {
+        allProducts = allProducts.filter(p => p.tags && p.tags.includes('sefin-secimi'));
+      } else if (ACTIVE_FILTER_TAG === 'favorites') {
+        allProducts = allProducts.filter(p => FAVORITES.has(p.id));
+      } else if (ACTIVE_FILTER_TAG === 'vejetaryen') {
+        allProducts = allProducts.filter(p => p.tags && p.tags.includes('vejetaryen'));
+      } else if (ACTIVE_FILTER_TAG === 'acili') {
+        allProducts = allProducts.filter(p => p.tags && p.tags.includes('acili'));
+      }
 
-      if (ACTIVE_SORT === 'price-asc') allProducts.sort((a, b) => a.price - b.price);
-      else if (ACTIVE_SORT === 'price-desc') allProducts.sort((a, b) => b.price - a.price);
-      else if (ACTIVE_SORT === 'name-asc') allProducts.sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+      // Sort
+      if (ACTIVE_SORT === 'price-asc') {
+        allProducts.sort((a, b) => a.price - b.price);
+      } else if (ACTIVE_SORT === 'price-desc') {
+        allProducts.sort((a, b) => b.price - a.price);
+      } else if (ACTIVE_SORT === 'name-asc') {
+        allProducts.sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+      }
 
       if (allProducts.length === 0) {
         main.innerHTML = `
           <div class="empty-state">
-            <h3 style="font-family:var(--font-serif);color:var(--forest-dark);margin-bottom:6px">Sonuç Bulunamadı</h3>
-            <p style="font-size:13.5px">Arama veya filtre kriterlerinize uygun ürün bulunamadı.</p>
+            <div class="empty-state-icon">🍽️</div>
+            <h3 style="font-family:var(--font-serif);margin-bottom:6px">Ürün Bulunamadı</h3>
+            <p>Arama veya filtre kriterlerinize uygun lezzet bulunamadı.</p>
           </div>
         `;
         return;
       }
 
+      // Group by Category if not searching or sorting, else show unified grid
       const cats = (MENU_DATA.categories || []).filter(c => !ACTIVE_MENU_GROUP || ((c.menuGroup || 'bayramoglu') === ACTIVE_MENU_GROUP));
       const showGrouped = (ACTIVE_SORT === 'default' && !q && ACTIVE_FILTER_TAG === 'all');
 
@@ -1579,20 +1936,26 @@
         cats.forEach(c => {
           const catId = typeof c === 'string' ? c : c.id;
           const catName = typeof c === 'string' ? c : c.name;
+          const catIcon = (typeof c === 'object' && c.icon) ? c.icon : '🍽️';
           const items = allProducts.filter(p => p.category === catId);
+
           if (items.length === 0) return;
 
           const sec = document.createElement('section');
           sec.className = 'category-section';
           sec.id = 'sec-' + catId;
+
           sec.innerHTML = `
             <div class="category-header">
-              <div class="category-title">${catName}</div>
-              <div class="category-desc num">${items.length} çeşit</div>
+              <div class="category-title">
+                <span>${catIcon}</span> <span>${catName}</span>
+              </div>
+              <div class="category-desc">${items.length} çeşit</div>
             </div>
-            <div class="products-grid"></div>
+            <div class="products-grid" id="grid-${catId}"></div>
           `;
           main.appendChild(sec);
+
           const grid = sec.querySelector('.products-grid');
           items.forEach(p => grid.appendChild(createProductCard(p)));
         });
@@ -1601,8 +1964,8 @@
         sec.className = 'category-section';
         sec.innerHTML = `
           <div class="category-header">
-            <div class="category-title">Seçilen Lezzetler</div>
-            <div class="category-desc num">${allProducts.length} ürün</div>
+            <div class="category-title"><span>✨</span> <span>Seçilen Lezzetler</span></div>
+            <div class="category-desc">${allProducts.length} ürün</div>
           </div>
           <div class="products-grid"></div>
         `;
@@ -1612,37 +1975,46 @@
       }
     }
 
+    // ── CREATE PRODUCT CARD ──
     function createProductCard(p) {
       const card = document.createElement('div');
       card.className = 'product-card';
       card.id = 'pcard-' + p.id;
-      const isFav = FAVORITES.has(p.id);
-      const qty = CART[p.id] ? CART[p.id].qty : 0;
 
-      let tagsHTML = '';
-      if (p.tags && p.tags.includes('sefin-secimi')) tagsHTML += `<span class="dish-tag chef">Şefin Seçimi</span>`;
-      if (p.tags && p.tags.includes('populer')) tagsHTML += `<span class="dish-tag pop">Popüler</span>`;
-      if (p.tags && p.tags.includes('vejetaryen')) tagsHTML += `<span class="dish-tag veg">Vejetaryen</span>`;
-      if (p.tags && p.tags.includes('acili')) tagsHTML += `<span class="dish-tag spicy">Acılı</span>`;
+      const isFav = FAVORITES.has(p.id);
+      const cartItem = CART[p.id];
+      const qty = cartItem ? cartItem.qty : 0;
+
+      // Badges
+      let badgesHTML = '';
+      if (p.tags && p.tags.includes('sefin-secimi')) badgesHTML += `<span class="food-badge badge-chef">Şefin Spesiyali</span>`;
+      if (p.tags && p.tags.includes('populer')) badgesHTML += `<span class="food-badge badge-populer">Popüler</span>`;
+      if (p.tags && p.tags.includes('vejetaryen')) badgesHTML += `<span class="food-badge badge-veggie">Vejetaryen</span>`;
+      if (p.tags && p.tags.includes('acili')) badgesHTML += `<span class="food-badge badge-spicy">Acılı</span>`;
+
+      // Fallback food SVG if image fails
+      const fallbackImg = `https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80`;
 
       card.innerHTML = `
-        <div class="card-info-col" onclick="openDetailModal('${p.id}')">
-          <div>
-            ${tagsHTML ? `<div class="card-tag-line">${tagsHTML}</div>` : ''}
-            <div class="product-name">${p.name}</div>
-            <div class="product-desc">${p.description || 'Günlük taze malzemelerle özenle hazırlanır.'}</div>
-          </div>
-          <div class="card-price-row">
-            <span class="product-price">${p.price} ₺</span>
-            <button class="fav-inline-btn ${isFav ? 'active' : ''}" onclick="toggleFavorite('${p.id}', event)" aria-label="Favori">
-              <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </button>
-          </div>
+        <div class="card-img-wrap" onclick="openDetailModal('${p.id}')">
+          <img src="${p.image || fallbackImg}" alt="${p.name}" class="card-img" loading="lazy" onerror="this.src='${fallbackImg}'">
+          <div class="card-badges">${badgesHTML}</div>
+          <button class="fav-btn ${isFav ? 'active' : ''}" onclick="toggleFavorite('${p.id}', event)">
+            ${isFav ? '❤️' : '🤍'}
+          </button>
         </div>
-        <div class="card-media-col" onclick="openDetailModal('${p.id}')">
-          <img src="${p.image || FALLBACK_PLATE_SVG}" alt="${p.name}" class="card-img" loading="lazy" onerror="this.onerror=null;this.src=FALLBACK_PLATE_SVG">
-          <div class="card-stepper-slot" id="stepperWrap-${p.id}">
-            ${renderCardStepperHTML(p.id, qty)}
+        <div class="card-body">
+          <div class="card-top" onclick="openDetailModal('${p.id}')">
+            <div class="product-name">${p.name}</div>
+            <div class="product-desc">${p.description || 'Taze ve kaliteli malzemelerle özenle hazırlanmıştır.'}</div>
+          </div>
+          <div class="card-foot">
+            <div class="product-price-box">
+              <span class="product-price">${p.price} <span class="product-price-cur">₺</span></span>
+            </div>
+            <div class="card-stepper-wrap" id="stepperWrap-${p.id}">
+              ${renderCardStepperHTML(p.id, qty)}
+            </div>
           </div>
         </div>
       `;
@@ -1651,10 +2023,10 @@
 
     function renderCardStepperHTML(productId, qty) {
       if (qty === 0) {
-        return `<button class="btn-add-circle" onclick="modifyCartQty('${productId}', 1, event)" aria-label="Sepete Ekle"><svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>`;
+        return `<button class="btn-add-initial" onclick="modifyCartQty('${productId}', 1, event)"><span>+</span> <span>Ekle</span></button>`;
       }
       return `
-        <div class="stepper-pill" onclick="event.stopPropagation()">
+        <div class="stepper-active-box">
           <button class="stepper-btn" onclick="modifyCartQty('${productId}', -1, event)">−</button>
           <span class="stepper-val">${qty}</span>
           <button class="stepper-btn" onclick="modifyCartQty('${productId}', 1, event)">+</button>
@@ -1662,28 +2034,49 @@
       `;
     }
 
-    // ── CART ──
+    // ── CART MANAGEMENT ──
     function modifyCartQty(productId, delta, event) {
       if (event) event.stopPropagation();
       playChime('pop');
+
       const p = (MENU_DATA.products || []).find(item => item.id === productId);
       if (!p) return;
-      if (!CART[productId]) CART[productId] = { product: p, qty: 0, note: '' };
-      CART[productId].qty += delta;
-      if (CART[productId].qty <= 0) delete CART[productId];
 
+      if (!CART[productId]) {
+        CART[productId] = { product: p, qty: 0, note: '' };
+      }
+
+      CART[productId].qty += delta;
+      if (CART[productId].qty <= 0) {
+        delete CART[productId];
+      }
+
+      // Update card stepper DOM directly
       const wrap = document.getElementById('stepperWrap-' + productId);
-      if (wrap) wrap.innerHTML = renderCardStepperHTML(productId, CART[productId] ? CART[productId].qty : 0);
+      if (wrap) {
+        const currentQty = CART[productId] ? CART[productId].qty : 0;
+        wrap.innerHTML = renderCardStepperHTML(productId, currentQty);
+      }
+
       updateTrayUI();
     }
 
     function updateTrayUI() {
       const tray = document.getElementById('floatingTray');
-      let totalCount = 0, totalPrice = 0;
-      Object.values(CART).forEach(it => { totalCount += it.qty; totalPrice += (it.qty * it.product.price); });
+      const countEl = document.getElementById('trayItemCount');
+      const totalEl = document.getElementById('trayTotalPrice');
+
+      let totalCount = 0;
+      let totalPrice = 0;
+
+      Object.values(CART).forEach(item => {
+        totalCount += item.qty;
+        totalPrice += (item.qty * item.product.price);
+      });
+
       if (totalCount > 0) {
-        document.getElementById('trayItemCount').textContent = totalCount;
-        document.getElementById('trayTotalPrice').textContent = totalPrice + ' ₺';
+        countEl.textContent = totalCount;
+        totalEl.textContent = totalPrice + ' ₺';
         tray.classList.add('visible');
       } else {
         tray.classList.remove('visible');
@@ -1691,11 +2084,14 @@
       }
     }
 
+    // ── CART MODAL RENDER ──
     function openOrderTrayModal() {
       const container = document.getElementById('cartItemsList');
       container.innerHTML = '';
+
       let subtotal = 0;
       const items = Object.values(CART);
+
       if (items.length === 0) {
         container.innerHTML = `<div class="empty-state"><p>Sepetiniz henüz boş.</p></div>`;
       } else {
@@ -1704,12 +2100,12 @@
           const row = document.createElement('div');
           row.className = 'cart-item-row';
           row.innerHTML = `
-            <div style="flex:1;min-width:0">
+            <div class="cart-item-info">
               <span class="cart-item-title">${it.product.name}</span>
-              <span class="cart-item-price num">${it.product.price * it.qty} ₺ (${it.product.price} ₺/ad.)</span>
+              <span class="cart-item-price">${it.product.price * it.qty} ₺ (${it.product.price} ₺/ad.)</span>
               ${it.note ? `<span class="cart-item-note">Not: ${it.note}</span>` : ''}
             </div>
-            <div class="stepper-pill">
+            <div class="stepper-active-box">
               <button class="stepper-btn" onclick="modifyCartQty('${it.product.id}', -1); openOrderTrayModal();">−</button>
               <span class="stepper-val">${it.qty}</span>
               <button class="stepper-btn" onclick="modifyCartQty('${it.product.id}', 1); openOrderTrayModal();">+</button>
@@ -1718,42 +2114,56 @@
           container.appendChild(row);
         });
       }
+
       document.getElementById('billSubtotal').textContent = subtotal + ' ₺';
       document.getElementById('billGrandTotal').textContent = subtotal + ' ₺';
       document.getElementById('trayTableIndicator').textContent = `Masa ${CURRENT_TABLE}`;
+
       openModal('trayModal');
     }
 
+    // ── WHATSAPP ORDER GENERATOR ──
     function sendOrderByWhatsapp() {
       const items = Object.values(CART);
-      if (items.length === 0) return;
+      if (items.length === 0) {
+        showToast('⚠️ Sepetinizde ürün bulunmuyor!');
+        return;
+      }
+
       const r = MENU_DATA.restaurant || {};
       const phone = (r.phone1 || '0541 553 77 58').replace(/[^0-9]/g, '');
       const note = document.getElementById('orderGeneralNote').value.trim();
 
       let total = 0;
-      let text = `*BAYRAMOĞLU & CRISPYPO SİPARİŞİ*\n`;
-      text += `Konum: Masa ${CURRENT_TABLE}\n`;
-      text += `Saat: ${new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}\n`;
+      let text = `*🛎️ BAYRAMOĞLU SİPARİŞİ*\n`;
+      text += `📍 *Konum:* Masa ${CURRENT_TABLE}\n`;
+      text += `🕒 *Saat:* ${new Date().toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}\n`;
       text += `--------------------------------\n`;
-      items.forEach(it => {
+
+      items.forEach((it, i) => {
         const itemTotal = it.qty * it.product.price;
         total += itemTotal;
         text += `• ${it.qty}x *${it.product.name}* — ${itemTotal} ₺\n`;
-        if (it.note) text += `  Not: ${it.note}\n`;
+        if (it.note) text += `   _Not: ${it.note}_\n`;
       });
+
       text += `--------------------------------\n`;
-      text += `Toplam Tutar: *${total} ₺*\n`;
-      if (note) text += `Masa Notu: ${note}\n`;
+      text += `💰 *Toplam Tutar:* ${total} ₺\n`;
+      if (note) text += `📝 *Masa Notu:* ${note}\n`;
+      text += `--------------------------------\n`;
+      text += `Lütfen siparişimizi onaylayınız. Teşekkürler!`;
 
       const targetPhone = phone.startsWith('90') ? phone : ('90' + phone.replace(/^0/, ''));
-      window.open(`https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodeURIComponent(text)}`, '_blank');
-      showToast('WhatsApp siparişi açılıyor');
+      const url = `https://api.whatsapp.com/send?phone=${targetPhone}&text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank');
+      showToast('📱 WhatsApp siparişi yönlendirildi!');
     }
 
+    // ── NOTIFY WAITER WITH ORDER (SERVER API) ──
     async function notifyWaiterOrder() {
       const items = Object.values(CART);
       if (items.length === 0) return;
+
       let summary = items.map(it => `${it.qty}x ${it.product.name}`).join(', ');
       const genNote = document.getElementById('orderGeneralNote').value.trim();
       if (genNote) summary += ` (Not: ${genNote})`;
@@ -1762,48 +2172,64 @@
         const res = await fetch('/api/call-waiter', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ table: `Masa ${CURRENT_TABLE}`, type: 'Masa Siparişi', note: summary })
+          body: JSON.stringify({
+            table: `Masa ${CURRENT_TABLE}`,
+            type: 'Masa Siparişi',
+            note: summary
+          })
         });
         if (res.ok) {
           playChime('success');
-          showToast('Siparişiniz garsona iletildi');
+          showToast('✅ Siparişiniz garsona ve mutfağa iletildi!');
           closeModal('trayModal');
-        } else sendOrderByWhatsapp();
-      } catch(e) { sendOrderByWhatsapp(); }
+        } else {
+          sendOrderByWhatsapp();
+        }
+      } catch (e) {
+        sendOrderByWhatsapp();
+      }
     }
 
+    // ── WAITER SERVICE CALL ──
     async function triggerServiceCall(callType) {
       playChime('success');
       try {
         await fetch('/api/call-waiter', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ table: `Masa ${CURRENT_TABLE}`, type: callType, note: '' })
+          body: JSON.stringify({
+            table: `Masa ${CURRENT_TABLE}`,
+            type: callType,
+            note: ''
+          })
         });
       } catch(e) {}
+
       closeModal('waiterModal');
-      showToast(`${callType} talebi iletildi`);
+      showToast(`✅ ${callType} talebi garsona iletildi!`);
     }
 
-    // ── PRODUCT DETAIL ──
+    // ── PRODUCT DETAIL MODAL ──
     function openDetailModal(productId) {
       const p = (MENU_DATA.products || []).find(it => it.id === productId);
       if (!p) return;
+
       ACTIVE_DETAIL_PRODUCT = p;
       const cartItem = CART[productId];
       ACTIVE_DETAIL_QTY = cartItem ? cartItem.qty : 1;
 
       document.getElementById('detailTitle').textContent = p.name;
-      document.getElementById('detailImg').src = p.image || FALLBACK_PLATE_SVG;
-      document.getElementById('detailDesc').textContent = p.description || 'Günlük taze malzemelerle özenle hazırlanır.';
+      document.getElementById('detailImg').src = p.image || 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80';
+      document.getElementById('detailDesc').textContent = p.description || 'Taze ve kaliteli malzemelerle özenle hazırlanmıştır.';
       document.getElementById('detailNoteInput').value = cartItem ? cartItem.note : '';
 
+      // Tags
       const tagsBox = document.getElementById('detailTags');
       tagsBox.innerHTML = '';
-      if (p.tags && p.tags.includes('sefin-secimi')) tagsBox.innerHTML += `<span class="dish-tag chef">Şefin Seçimi</span>`;
-      if (p.tags && p.tags.includes('populer')) tagsBox.innerHTML += `<span class="dish-tag pop">Popüler</span>`;
-      if (p.tags && p.tags.includes('vejetaryen')) tagsBox.innerHTML += `<span class="dish-tag veg">Vejetaryen</span>`;
-      if (p.tags && p.tags.includes('acili')) tagsBox.innerHTML += `<span class="dish-tag spicy">Acılı</span>`;
+      if (p.tags && p.tags.includes('sefin-secimi')) tagsBox.innerHTML += `<span class="food-badge badge-chef">Şefin Spesiyali</span>`;
+      if (p.tags && p.tags.includes('populer')) tagsBox.innerHTML += `<span class="food-badge badge-populer">Popüler</span>`;
+      if (p.tags && p.tags.includes('vejetaryen')) tagsBox.innerHTML += `<span class="food-badge badge-veggie">Vejetaryen</span>`;
+      if (p.tags && p.tags.includes('acili')) tagsBox.innerHTML += `<span class="food-badge badge-spicy">Acılı</span>`;
 
       updateDetailPriceDisplay();
       openModal('detailModal');
@@ -1818,40 +2244,61 @@
     function updateDetailPriceDisplay() {
       if (!ACTIVE_DETAIL_PRODUCT) return;
       document.getElementById('detailQtyVal').textContent = ACTIVE_DETAIL_QTY;
-      document.getElementById('detailTotalPrice').textContent = (ACTIVE_DETAIL_QTY * ACTIVE_DETAIL_PRODUCT.price) + ' ₺';
+      const total = ACTIVE_DETAIL_QTY * ACTIVE_DETAIL_PRODUCT.price;
+      document.getElementById('detailTotalPrice').textContent = total + ' ₺';
     }
 
     function addDetailToCart() {
       if (!ACTIVE_DETAIL_PRODUCT) return;
       const note = document.getElementById('detailNoteInput').value.trim();
-      CART[ACTIVE_DETAIL_PRODUCT.id] = { product: ACTIVE_DETAIL_PRODUCT, qty: ACTIVE_DETAIL_QTY, note };
+
+      CART[ACTIVE_DETAIL_PRODUCT.id] = {
+        product: ACTIVE_DETAIL_PRODUCT,
+        qty: ACTIVE_DETAIL_QTY,
+        note: note
+      };
+
+      // Update card stepper DOM directly
       const wrap = document.getElementById('stepperWrap-' + ACTIVE_DETAIL_PRODUCT.id);
-      if (wrap) wrap.innerHTML = renderCardStepperHTML(ACTIVE_DETAIL_PRODUCT.id, ACTIVE_DETAIL_QTY);
+      if (wrap) {
+        wrap.innerHTML = renderCardStepperHTML(ACTIVE_DETAIL_PRODUCT.id, ACTIVE_DETAIL_QTY);
+      }
+
       playChime('success');
       updateTrayUI();
       closeModal('detailModal');
-      showToast(`${ACTIVE_DETAIL_QTY}x ${ACTIVE_DETAIL_PRODUCT.name} sepete eklendi`);
+      showToast(`✅ ${ACTIVE_DETAIL_QTY}x ${ACTIVE_DETAIL_PRODUCT.name} sepete eklendi!`);
     }
 
     // ── FAVORITES ──
     function toggleFavorite(productId, event) {
       if (event) event.stopPropagation();
       playChime('pop');
+
       if (FAVORITES.has(productId)) {
         FAVORITES.delete(productId);
-        showToast('Favorilerden çıkarıldı');
+        showToast('🤍 Favorilerden çıkarıldı.');
       } else {
         FAVORITES.add(productId);
-        showToast('Favorilere eklendi');
+        showToast('❤️ Favorilere eklendi!');
       }
+
       localStorage.setItem('bayramoglu_favs', JSON.stringify(Array.from(FAVORITES)));
       updateFavBadge();
+
+      // Update card heart
       const card = document.getElementById('pcard-' + productId);
       if (card) {
-        const btn = card.querySelector('.fav-inline-btn');
-        if (btn) btn.className = `fav-inline-btn ${FAVORITES.has(productId) ? 'active' : ''}`;
+        const btn = card.querySelector('.fav-btn');
+        if (btn) {
+          btn.className = `fav-btn ${FAVORITES.has(productId) ? 'active' : ''}`;
+          btn.textContent = FAVORITES.has(productId) ? '❤️' : '🤍';
+        }
       }
-      if (ACTIVE_FILTER_TAG === 'favorites') renderProducts();
+
+      if (ACTIVE_FILTER_TAG === 'favorites') {
+        renderProducts();
+      }
     }
 
     function updateFavBadge() {
@@ -1859,31 +2306,46 @@
       if (badge) badge.textContent = FAVORITES.size;
     }
 
+    // ── SEARCH & FILTER CONTROLS ──
     function handleSearchInput(val) {
       SEARCH_QUERY = val;
-      document.getElementById('searchClearBtn').style.display = val ? 'block' : 'none';
+      const btn = document.getElementById('searchClearBtn');
+      if (btn) btn.style.display = val ? 'block' : 'none';
       renderProducts();
     }
 
     function clearSearch() {
-      document.getElementById('menuSearchInput').value = '';
+      const inp = document.getElementById('menuSearchInput');
+      if (inp) inp.value = '';
       SEARCH_QUERY = '';
       document.getElementById('searchClearBtn').style.display = 'none';
       renderProducts();
     }
 
-    function handleSortChange(val) { ACTIVE_SORT = val; renderProducts(); }
-
-    function applyTagFilter(tag, btn) {
-      ACTIVE_FILTER_TAG = tag;
-      document.querySelectorAll('.chip-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
+    function handleSortChange(val) {
+      ACTIVE_SORT = val;
       renderProducts();
     }
 
-    function openModal(id) { const m = document.getElementById(id); if (m) m.classList.add('open'); }
-    function closeModal(id) { const m = document.getElementById(id); if (m) m.classList.remove('open'); }
-    function closeSheetOnBackdrop(e, id) { if (e.target === e.currentTarget) closeModal(id); }
+    function applyTagFilter(tag, btnElement) {
+      ACTIVE_FILTER_TAG = tag;
+      document.querySelectorAll('.chip-btn').forEach(b => b.classList.remove('active'));
+      if (btnElement) btnElement.classList.add('active');
+      renderProducts();
+    }
+
+    // ── MODAL HELPERS ──
+    function openModal(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.add('open');
+    }
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.remove('open');
+    }
+    function closeSheetOnBackdrop(e, id) {
+      if (e.target === e.currentTarget) closeModal(id);
+    }
     function openTablePickerModal() { openModal('tableModal'); }
     function openWaiterModal() { openModal('waiterModal'); }
     function openWifiModal() { openModal('wifiModal'); }
@@ -1891,17 +2353,23 @@
     function copyWifiPassword() {
       const pass = document.getElementById('wifiPassDisplay').textContent;
       navigator.clipboard.writeText(pass)
-        .then(() => { playChime('success'); showToast('Wi-Fi şifresi kopyalandı: ' + pass); })
+        .then(() => {
+          playChime('success');
+          showToast('📋 Wi-Fi şifresi kopyalandı: ' + pass);
+        })
         .catch(() => prompt('Wi-Fi Şifresi:', pass));
     }
 
+    // ── TOAST NOTIFICATION ──
     let toastTimer = null;
     function showToast(msg) {
       const t = document.getElementById('appToast');
-      document.getElementById('toastMsg').textContent = msg;
+      const m = document.getElementById('toastMsg');
+      if (!t || !m) return;
+      m.textContent = msg;
       t.classList.add('show');
       if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
     }
   </script>
 </body>
