@@ -1808,7 +1808,12 @@ ${baseMsg}`;
       // Reset search & tag filters cleanly on switch
       SEARCH_QUERY = '';
       const searchInp = document.getElementById('menuSearchInput');
-      if (searchInp) searchInp.value = '';
+      if (searchInp) {
+        searchInp.value = '';
+        searchInp.placeholder = groupId === 'crispypo'
+          ? 'Menüde lezzet ara (Örn: Chicken Burger, Cheddar, Tenders)...'
+          : 'Menüde lezzet ara (Örn: Kıymalı, Alfredo, Kaşarlı)...';
+      }
       const clearBtn = document.getElementById('searchClearBtn');
       if (clearBtn) clearBtn.style.display = 'none';
       ACTIVE_FILTER_TAG = 'all';
